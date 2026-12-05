@@ -40,6 +40,63 @@ def make_version(config, payload):
     }
 
 
+def _article_errors(prefix, article, schools, sources, seen):
+    if not isinstance(article, dict):
+        return [f"{prefix}: 公告必須是物件"]
+    errors = []
+    article_id = article.get("id")
+    if not isinstance(article_id, str) or not article_id or article_id in seen:
+        errors.append(f"{prefix}: 公告 ID 缺少或重複")
+    else:
+        seen.add(article_id)
+    if not isinstance(article.get("title"), str) or not article["title"].strip():
+        errors.append(f"{prefix}: 缺少標題")
+    try:
+        parsed_date(article.get("published"))
+    except (ValueError, TypeError):
+        errors.append(f"{prefix}: 發布日期無效或缺少時區")
+    targets = article.get("schools")
+    if not isinstance(targets, list) or not targets or any(school not in schools for school in targets):
+        errors.append(f"{prefix}: 學校欄位無效")
+    source = sources.get(article.get("sourceId"))
+    if not source or article.get("source") != source.get("name"):
+        errors.append(f"{prefix}: 未知來源 ID 或名稱不符")
+    elif isinstance(targets, list) and set(targets) != set(source.get("schools", [source.get("school")])):
+        errors.append(f"{prefix}: 學校與來源不符")
+    for field in ("url", "sourceUrl", "siteUrl"):
+        if article.get(field) and not valid_url(article[field]):
+            errors.append(f"{prefix}: {field} 網址無效")
+    attachments = article.get("attachments", [])
+    if not isinstance(attachments, list):
+        errors.append(f"{prefix}: attachments 必須是陣列")
+    else:
+        for attachment in attachments:
+            if isinstance(attachment, str) and attachment.strip():
+                continue
+            if not isinstance(attachment, dict) or not isinstance(attachment.get("name"), str) or not attachment["name"].strip() or not valid_url(attachment.get("url")):
+                errors.append(f"{prefix}: 附件名稱或網址無效")
+    return errors
+
+
+def _status_errors(status):
+    errors = []
+    if 'consecutiveFailures' in status and (type(status['consecutiveFailures']) is not int or status['consecutiveFailures'] < 0):
+        errors.append('來源連續失敗次數無效')
+    if status.get("status") not in ("ok", "warning", "error"):
+        errors.append("來源狀態值無效")
+    if not isinstance(status.get("itemCount"), int) or isinstance(status.get("itemCount"), bool) or status["itemCount"] < 0:
+        errors.append("來源筆數無效")
+    for key in ("lastAttemptAt", "lastSuccessfulAt"):
+        if status.get(key) is None and (key == "lastAttemptAt" or status.get("status") != "error"):
+            errors.append(f"來源 {status.get('id')} 缺少 {key}")
+        if status.get(key) is not None:
+            try:
+                parsed_date(status[key])
+            except (ValueError, TypeError):
+                errors.append(f"來源 {status.get('id')} 的 {key} 日期無效")
+    return errors
+
+
 def validate_snapshot(config, data, version):
     """Return errors without network access or filesystem writes."""
     errors = []
@@ -54,41 +111,7 @@ def validate_snapshot(config, data, version):
         return errors + ["articles 必須是陣列"]
     seen = set()
     for index, article in enumerate(articles):
-        prefix = f"articles[{index}]"
-        if not isinstance(article, dict):
-            errors.append(f"{prefix}: 公告必須是物件")
-            continue
-        article_id = article.get("id")
-        if not isinstance(article_id, str) or not article_id or article_id in seen:
-            errors.append(f"{prefix}: 公告 ID 缺少或重複")
-        else:
-            seen.add(article_id)
-        if not isinstance(article.get("title"), str) or not article["title"].strip():
-            errors.append(f"{prefix}: 缺少標題")
-        try:
-            parsed_date(article.get("published"))
-        except (ValueError, TypeError):
-            errors.append(f"{prefix}: 發布日期無效或缺少時區")
-        targets = article.get("schools")
-        if not isinstance(targets, list) or not targets or any(school not in schools for school in targets):
-            errors.append(f"{prefix}: 學校欄位無效")
-        source = sources.get(article.get("sourceId"))
-        if not source or article.get("source") != source.get("name"):
-            errors.append(f"{prefix}: 未知來源 ID 或名稱不符")
-        elif isinstance(targets, list) and set(targets) != set(source.get("schools", [source.get("school")])):
-            errors.append(f"{prefix}: 學校與來源不符")
-        for field in ("url", "sourceUrl", "siteUrl"):
-            if article.get(field) and not valid_url(article[field]):
-                errors.append(f"{prefix}: {field} 網址無效")
-        attachments = article.get("attachments", [])
-        if not isinstance(attachments, list):
-            errors.append(f"{prefix}: attachments 必須是陣列")
-        else:
-            for attachment in attachments:
-                if isinstance(attachment, str) and attachment.strip():
-                    continue
-                if not isinstance(attachment, dict) or not isinstance(attachment.get("name"), str) or not attachment["name"].strip() or not valid_url(attachment.get("url")):
-                    errors.append(f"{prefix}: 附件名稱或網址無效")
+        errors.extend(_article_errors(f"articles[{index}]", article, schools, sources, seen))
     if version.get("schemaVersion") != SCHEMA_VERSION or data.get("schemaVersion") != SCHEMA_VERSION:
         errors.append("不支援的資料格式版本")
     if version.get("dataVersion") != content_hash(articles):
@@ -110,20 +133,7 @@ def validate_snapshot(config, data, version):
         errors.append("來源狀態未完整對應設定來源")
     else:
         for status in statuses:
-            if 'consecutiveFailures' in status and (type(status['consecutiveFailures']) is not int or status['consecutiveFailures'] < 0):
-                errors.append('來源連續失敗次數無效')
-            if status.get("status") not in ("ok", "warning", "error"):
-                errors.append("來源狀態值無效")
-            if not isinstance(status.get("itemCount"), int) or isinstance(status.get("itemCount"), bool) or status["itemCount"] < 0:
-                errors.append("來源筆數無效")
-            for key in ("lastAttemptAt", "lastSuccessfulAt"):
-                if status.get(key) is None and (key == "lastAttemptAt" or status.get("status") != "error"):
-                    errors.append(f"來源 {status.get('id')} 缺少 {key}")
-                if status.get(key) is not None:
-                    try:
-                        parsed_date(status[key])
-                    except (ValueError, TypeError):
-                        errors.append(f"來源 {status.get('id')} 的 {key} 日期無效")
+            errors.extend(_status_errors(status))
     return errors
 
 
