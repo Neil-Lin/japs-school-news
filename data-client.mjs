@@ -144,6 +144,45 @@ async function derivedVersion(config, wire, sourceVersion, raw) {
   };
 }
 
+// Upgrade path for clients that last saved the pre-split full bundle (snapshot-v2).
+async function readLegacySnapshot(storage, root, slug) {
+  try {
+    if (!(await storage.keys()).includes(snapshotCacheName(root.href))) return undefined;
+    const old = await storage.open(snapshotCacheName(root.href));
+    const response = await old.match(new URL('data/offline-snapshot', root).href);
+    if (!response) return undefined;
+    const legacy = await response.json();
+    await verify(legacy.config, legacy.data, legacy.version);
+    const data = prepareSchoolData(legacy.config, legacy.data.articles, slug);
+    const candidate = {config: legacy.config, data, schoolSlug: slug, savedAt: legacy.savedAt,
+      version: await derivedVersion(legacy.config, data, legacy.version, legacy.data)};
+    await verifySchool(candidate, slug);
+    return candidate;
+  } catch {
+    // An unreadable legacy cache is never used as a substitute for verified data.
+    return undefined;
+  }
+}
+
+// Any other school's verified entry still carries a config, so navigation can be offered.
+async function findCachedConfig(cache) {
+  try {
+    for (const request of await cache.keys()) {
+      try {
+        const response = await cache.match(request);
+        const candidate = await response.json();
+        await verifySchool(candidate, candidate.schoolSlug);
+        return candidate.config;
+      } catch {
+        // A corrupt school's entry must not hide navigation from another valid entry.
+      }
+    }
+  } catch {
+    // No valid configuration is available for navigation.
+  }
+  return undefined;
+}
+
 async function loadSchoolSnapshot({baseURL, schoolSlug: slug, fetcher = fetch, storage = globalThis.caches,
   timeoutMs = 8000, now = () => new Date().toISOString()}) {
   if (!/^[a-z][a-z0-9-]*$/.test(slug)) throw new Error('學校識別碼無效');
@@ -164,25 +203,8 @@ async function loadSchoolSnapshot({baseURL, schoolSlug: slug, fetcher = fetch, s
     // Ignore corrupt/denied storage, then try the legacy bundle or the network.
   }
   if (!saved && storage) {
-    try {
-      const names = await storage.keys();
-      if (names.includes(snapshotCacheName(root.href))) {
-        const old = await storage.open(snapshotCacheName(root.href));
-        const response = await old.match(new URL('data/offline-snapshot', root).href);
-        if (response) {
-          const legacy = await response.json();
-          await verify(legacy.config, legacy.data, legacy.version);
-          const data = prepareSchoolData(legacy.config, legacy.data.articles, slug);
-          const candidate = {config: legacy.config, data, schoolSlug: slug, savedAt: legacy.savedAt,
-            version: await derivedVersion(legacy.config, data, legacy.version, legacy.data)};
-          await verifySchool(candidate, slug);
-          saved = candidate;
-          derived = true;
-        }
-      }
-    } catch {
-      // An unreadable legacy cache is never used as a substitute for verified data.
-    }
+    saved = await readLegacySnapshot(storage, root, slug);
+    derived = Boolean(saved);
   }
 
   async function persist(bundle) {
@@ -255,23 +277,7 @@ async function loadSchoolSnapshot({baseURL, schoolSlug: slug, fetcher = fetch, s
     return {config: saved.config, data: hydrateSchoolData(saved.config, saved.data, saved.version), schoolSlug: slug,
       mode: 'cached', cacheAvailable: true, savedAt: saved.savedAt, failure: failure?.message};
   }
-  if (!latestConfig && cache) {
-    try {
-      for (const request of await cache.keys()) {
-        try {
-          const response = await cache.match(request);
-          const candidate = await response.json();
-          await verifySchool(candidate, candidate.schoolSlug);
-          latestConfig = candidate.config;
-          break;
-        } catch {
-          // A corrupt school's entry must not hide navigation from another valid entry.
-        }
-      }
-    } catch {
-      // No valid configuration is available for navigation.
-    }
-  }
+  if (!latestConfig && cache) latestConfig = await findCachedConfig(cache);
   const error = new Error('暫時無法載入此校公告，且尚無可用的本校離線資料。請連線後重試。');
   error.code = 'school-data-unavailable';
   error.config = latestConfig;
