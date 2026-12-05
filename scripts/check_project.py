@@ -5,9 +5,20 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+MIN_PYTHON = (3, 12)
+
+
+def require_python():
+    if sys.version_info < MIN_PYTHON:
+        raise SystemExit(
+            "需要 Python %d.%d 以上（見 .python-version），目前是 %s。"
+            "系統 python3 太舊時可改用：uv run python scripts/check_project.py"
+            % (*MIN_PYTHON, sys.version.split()[0])
+        )
 
 
 def main():
+    require_python()
     commands = [
         [sys.executable, "scripts/build_site.py", "--check"],
         [sys.executable, "scripts/build_site.py"],

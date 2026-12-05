@@ -6,7 +6,7 @@
 
 以 GitHub Pages 發布的學校消息彙整頁面，預定每日臺灣時間 10:30、16:30 由 GitHub Actions 檢查 RSS 資料；排程可能延遲，實際成功檢查時間以頁面「最近檢查」為準。資料保留最近一年，來源錯誤會寫入 `articles.json` 並在 workflow 中顯示。
 
-本機需 Python 3.9+ 與 Node.js 20+。執行 `python3 scripts/update_feed.py` 可更新資料並自動產生分校檔；網站會依學校、分類與關鍵字搜尋顯示發布時間、標題、原文連結或內容摘要，並顯示各校今日新增筆數與來源更新狀態。前端設定集中在 `config.json`，資料版本寫在 `data/version.json`，各校精簡公告位於 `data/schools/<slug>.json`；頁面只下載當校的一年份資料，內容未變時重用快取。
+本機需 Python 3.12+（版本寫在 `.python-version`）與 Node.js 22+，與 CI 相同；macOS 內建的 `python3` 太舊時，可用 `uv run python <腳本>` 執行。執行 `python3 scripts/update_feed.py` 可更新資料並自動產生分校檔；網站會依學校、分類與關鍵字搜尋顯示發布時間、標題、原文連結或內容摘要，並顯示各校今日新增筆數與來源更新狀態。前端設定集中在 `config.json`，資料版本寫在 `data/version.json`，各校精簡公告位於 `data/schools/<slug>.json`；頁面只下載當校的一年份資料，內容未變時重用快取。
 
 部署前會執行完整離線檢查，包含設定、產生頁面、程式、公告欄位、附件格式、網址與重複 ID；RSS 更新後會再驗證一次，驗證失敗就不會發布新資料。臺北市教育局來源因網站憑證與 Python TLS 相容性問題，使用仍會驗證憑證的 `curl` 抓取，其餘來源維持 Python 抓取。
 
@@ -14,7 +14,7 @@
 
 分類支援 checkbox 多選，預設不勾選「教育局消息」「研習資訊」「教師研習及活動」，其餘分類預設勾選；使用者仍可手動選取或按「全部」全選／取消全選，部分選取時顯示半選。預設排除以穩定分類 ID 定義，分類改名仍維持原設定；不依公告標題猜測受眾。分類之間取聯集，因此同篇若也出現在已選的親職資訊等分類，仍會顯示。搜尋條件再取交集；未選任何分類時不顯示公告。網址以分類 ID 記錄 `categories`、`q`、`page`，可分享並還原明確選擇；`categories=` 代表全不選，沒有該參數才使用預設。分類 ID 集中於 `config.json` 的 `categoryIds`，修改顯示名稱時應保留 ID。
 
-首次取得專案後，先執行 `python3 scripts/build_site.py` 產生本機資產，再執行 `python3 -m http.server 8000`，開啟 `http://localhost:8000/`。前端使用原生 ES modules，需透過 HTTP 預覽。完整回歸檢查統一使用 `python3 scripts/check_project.py`，不連線抓取 RSS、不提交或部署。它會檢查產生檔是否最新、重建資產、檢查 JavaScript 語法、執行 Node／Python 測試及資料驗證。程式寫法由 `tests/code-rules.test.mjs` 自動檢查，掃描所有原始碼目錄（含日後新增的目錄）：HTML 跳脫、台北時區日期格式、一天毫秒數、SHA-256 雜湊與請求逾時只能使用 `format.mjs` 提供的 `esc`、`taipeiFormat`／`taipeiDay`、`DAY`、`sha256Hex`、`withDeadline`；Python 發布資料時逐檔替換與失敗回復只能使用 `scripts/atomic_files.py` 的 `replace_files`，台北時區只能使用 `scripts/taipei_time.py` 的 `TAIPEI`，解析 ISO 時間直接用 `datetime.fromisoformat`、不手動把 `Z` 換成 `+00:00`；不得新增零延遲計時器補時序，也不得加入忽略檢查的標記。工作流程 YAML 契約測試使用系統 Ruby/Psych；未安裝 Ruby 時會明確跳過該組測試，其餘檢查照常執行。
+首次取得專案後，先執行 `python3 scripts/build_site.py` 產生本機資產，再執行 `python3 -m http.server 8000`，開啟 `http://localhost:8000/`。前端使用原生 ES modules，需透過 HTTP 預覽。完整回歸檢查統一使用 `python3 scripts/check_project.py`，不連線抓取 RSS、不提交或部署。它會檢查產生檔是否最新、重建資產、檢查 JavaScript 語法、執行 Node／Python 測試及資料驗證。程式寫法規則由 `tests/code-rules.test.mjs` 自動檢查，條列見 [維護工程](docs/maintenance.md#程式寫法規則)。工作流程 YAML 契約測試使用系統 Ruby/Psych；未安裝 Ruby 時會明確跳過該組測試，其餘檢查照常執行。
 
 
 公告合併使用正規化原文網址或來源範圍內的 GUID，不以標題合併；同名不同篇公告會分開保留，同篇跨分類公告保留全部來源原文與附件。每個 RSS 來源在 `config.json` 有穩定的 `id`，修改名稱／網址時應保留 ID。

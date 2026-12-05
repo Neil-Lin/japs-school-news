@@ -48,7 +48,7 @@ GitHub排程可能延遲；本表是排程時間，並非準時完成保證。�
 
 ## 本機與CI
 
-CI固定使用Node22、Python3.12，定義在 `.github/actions/setup/action.yml`。網站執行不依賴npm套件；只有瀏覽器測試需安裝鎖定版本的開發依賴。Dependabot每月提供npm與Actions更新PR，仍須通過檢查再合併。
+CI固定使用Node22、Python3.12，定義在 `.github/actions/setup/action.yml`；本機版本寫在 `.python-version`，`check_project.py` 遇到較舊的Python會直接停止並說明。網站執行不依賴npm套件；只有瀏覽器測試需安裝鎖定版本的開發依賴。Dependabot每月提供npm與Actions更新PR，仍須通過檢查再合併。
 
 ```sh
 python3 scripts/build_site.py
@@ -68,6 +68,17 @@ node scripts/recovery_drill.mjs
 午餐與基本資訊共用 `dialog-controller.mjs` 管理返回、鎖住背景捲動、焦點循環及關閉；資料讀取／取消仍由午餐模組負責。焦點排除收合details內的隱藏連結，避免WebKit落入不可見內容。
 
 `performance-baseline.json`記錄打包後JS／CSS、離線預載（含五校HTML及圖片）、逐校資料位元組。程式與離線檔案允許15%加1KiB成長；逐校資料按公告數同比成長並加20%與16KiB餘裕，另有10MB原始／2MBgzip上限。gzip是估算壓縮大小，實際傳輸視主機設定。Node處理時間獨立記錄，不當手機速度門檻。新增功能確需改預算時，先檢查原因，再執行 `node scripts/performance_budget.mjs --record` 並審查baseline差異。
+
+## 程式寫法規則
+
+`tests/code-rules.test.mjs` 掃描所有原始碼目錄（含日後新增的目錄），以下寫法違反時檢查會失敗：
+
+- HTML 跳脫只用 `format.mjs` 的 `esc`。
+- 台北時區日期格式只用 `taipeiFormat`／`taipeiDay`；一天的毫秒數只用 `DAY`。
+- SHA-256 雜湊只用 `sha256Hex`；請求逾時只用 `withDeadline`。
+- Python 發布資料時，逐檔替換與失敗回復只用 `scripts/atomic_files.py` 的 `replace_files`。
+- Python 台北時區只用 `scripts/taipei_time.py` 的 `TAIPEI`；解析 ISO 時間直接用 `datetime.fromisoformat`，不手動把 `Z` 換成 `+00:00`（因此需要 Python 3.11 以上，專案固定 3.12）。
+- 不得新增零延遲計時器補時序，也不得加入忽略檢查的標記。
 
 ## 發布與回復
 
