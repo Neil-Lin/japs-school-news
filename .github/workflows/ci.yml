@@ -27,7 +27,7 @@ jobs:
         run: node scripts/recovery_drill.mjs
       - name: Record data preparation timings
         run: node scripts/measure_performance.mjs > reports/performance-timings.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: performance
@@ -44,7 +44,7 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - name: Check parent flows in Chromium and mobile WebKit
         run: npm run test:browser
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: browser-regression
@@ -81,7 +81,7 @@ jobs:
           node tests/visual/capture.mjs reports/visual/base --dist ../visual-base/dist
       - name: Report screenshot differences
         run: node tests/visual/compare.mjs reports/visual/base reports/visual/head
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: visual-comparison

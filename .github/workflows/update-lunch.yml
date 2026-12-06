@@ -37,7 +37,7 @@ jobs:
           fi
       - name: Keep attempt diagnostics even if all sources failed
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: lunch-attempt
           path: ${{ runner.temp }}/lunch-attempt.json
