@@ -20,8 +20,7 @@ $base_tag  <title>$page_title</title>
   <a class="skip-link" href="$skip_href">跳至公告內容</a>
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">ELEMENTARY SCHOOL NEWS</p>
-      <nav id="schoolSwitch" class="school-switch" aria-label="選擇學校"></nav>
+      <nav id="schoolSwitch" class="school-switch" aria-label="選擇學校">$school_switch</nav>
       <div class="heading-row">
         <h1 id="schoolTitle">$school_name <em>消息牆</em></h1>
         <div class="hero-actions">
@@ -53,7 +52,7 @@ $base_tag  <title>$page_title</title>
     </div>
     <fieldset class="category-fieldset">
       <legend class="sr-only">消息分類（可多選）</legend>
-      <div id="filters" class="filters"></div>
+      <div id="filters" class="filters">$category_filters</div>
     </fieldset>
     <div class="filter-tools">
       <p id="filterSummary" class="filter-summary"></p>

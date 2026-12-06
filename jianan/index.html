@@ -7,7 +7,7 @@
   <base href="../">
   <title>建安國小消息牆</title>
   <meta name="description" content="建安國小校內公告、家長資訊與教育消息，支援分類多選與關鍵字搜尋。">
-  <link rel="stylesheet" href="static/styles.6865d8c9acd0.css">
+  <link rel="stylesheet" href="static/styles.d72df203aab2.css">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#18332f">
   <meta name="mobile-web-app-capable" content="yes">
@@ -21,8 +21,7 @@
   <a class="skip-link" href="jianan/#main">跳至公告內容</a>
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">ELEMENTARY SCHOOL NEWS</p>
-      <nav id="schoolSwitch" class="school-switch" aria-label="選擇學校"></nav>
+      <nav id="schoolSwitch" class="school-switch" aria-label="選擇學校"><a class="school-tab" href="renai/">仁愛國小</a><a class="school-tab active" aria-current="page" href="jianan/">建安國小</a><a class="school-tab" href="dunhua/">敦化國小</a><a class="school-tab" href="boai/">博愛國小</a><a class="school-tab" href="guangfu/">光復國小</a></nav>
       <div class="heading-row">
         <h1 id="schoolTitle">建安國小 <em>消息牆</em></h1>
         <div class="hero-actions">
@@ -54,7 +53,7 @@
     </div>
     <fieldset class="category-fieldset">
       <legend class="sr-only">消息分類（可多選）</legend>
-      <div id="filters" class="filters"></div>
+      <div id="filters" class="filters"><label class="filter"><input type="checkbox" value="__all"><span>全部</span></label><label class="filter"><input type="checkbox" value="education-department"><span>教育局消息</span></label><label class="filter"><input type="checkbox" value="activity-column"><span>活動專欄</span></label><label class="filter"><input type="checkbox" value="administration"><span>行政公告</span></label><label class="filter"><input type="checkbox" value="honors"><span>榮譽榜</span></label><label class="filter"><input type="checkbox" value="training"><span>研習資訊</span></label><label class="filter"><input type="checkbox" value="competition-info"><span>比賽資訊</span></label><label class="filter"><input type="checkbox" value="admin-files"><span>行政檔案</span></label></div>
     </fieldset>
     <div class="filter-tools">
       <p id="filterSummary" class="filter-summary"></p>
@@ -112,6 +111,6 @@
       <p class="school-info-source">查核日期與頁面公告的「最近檢查」分開計算。</p>
     </details></div>
   </dialog>
-  <script type="module" src="static/app.ff48942c97ba.js"></script>
+  <script type="module" src="static/app.05f6ff566aa8.js"></script>
 </body>
 </html>
