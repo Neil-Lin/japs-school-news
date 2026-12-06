@@ -40,11 +40,11 @@ jobs:
         run: python scripts/build_site.py --output dist
       - name: Record expected public response hashes
         run: python scripts/verify_deployment.py --prepare dist --output reports/deploy-expected.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: deploy-expectations
           path: reports/deploy-expected.json
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
@@ -63,11 +63,11 @@ jobs:
       - name: Deploy the validated public artifact
         id: deployment
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Retry Pages deployment once
         id: retry
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
   verify:
     needs: [build, deploy]
     runs-on: ubuntu-latest
@@ -84,7 +84,7 @@ jobs:
           path: reports
       - name: Verify all published pages, assets and data against this deployment
         run: python scripts/verify_deployment.py --expected reports/deploy-expected.json --base-url https://neil-lin.github.io/japs-school-news/ --output reports/deploy-verification.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: deploy-verification
