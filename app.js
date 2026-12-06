@@ -48,12 +48,9 @@ function showDataState({data, mode, cacheAvailable}) {
   return {stale};
 }
 
+// The school links are written into each page at build time (scripts/build_site.py).
 function setSchoolHeader(config, activeSchool) {
-  const {schools, schoolMeta} = config;
-  const root = new URL('./', document.baseURI);
-  document.querySelector('#schoolSwitch').innerHTML = schools.map(school => (
-    `<a class="school-tab ${school === activeSchool ? 'active' : ''}" href="${esc(new URL(schoolMeta[school].slug + '/', root).href)}" ${school === activeSchool ? 'aria-current="page"' : ''}>${esc(school)}</a>`
-  )).join('');
+  const {schoolMeta} = config;
   document.querySelector('#schoolTitle').innerHTML = esc(activeSchool) + ' <em>消息牆</em>';
   const official = document.querySelector('#officialSite');
   official.href = safeURL(schoolMeta[activeSchool].site);
@@ -104,6 +101,7 @@ function showCachedFallback(bundle) {
   document.querySelector('#statusHint').textContent = '使用上次資料';
 }
 
+// Keep this markup in step with render_category_filters in scripts/build_site.py.
 function renderFilters(filters, categories) {
   filters.innerHTML = [{id: '__all', name: '全部'}, ...categories].map(category => (
     `<label class="filter"><input type="checkbox" value="${esc(category.id)}"><span>${esc(category.name)}</span></label>`

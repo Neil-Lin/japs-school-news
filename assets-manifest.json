@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assets": {
-    "app.js": "static/app.ff48942c97ba.js",
+    "app.js": "static/app.05f6ff566aa8.js",
     "data-client.mjs": "static/data-client.ebca3805a239.mjs",
     "dialog-controller.mjs": "static/dialog-controller.97b08fbd330d.mjs",
     "format.mjs": "static/format.d137971714bc.mjs",
@@ -12,9 +12,9 @@
     "news-health.mjs": "static/news-health.02ff0104847a.mjs",
     "school-data.mjs": "static/school-data.7bea4d54d8f6.mjs",
     "school-info-ui.mjs": "static/school-info-ui.5a884734f1a2.mjs",
-    "styles.css": "static/styles.6865d8c9acd0.css"
+    "styles.css": "static/styles.d72df203aab2.css"
   },
-  "shellVersion": "38133148cd41ae32",
+  "shellVersion": "d8318ac0237b62f0",
   "pages": [
     "index.html",
     "renai/index.html",
@@ -64,7 +64,7 @@
     "renai/index.html",
     "school-data.mjs",
     "school-info-ui.mjs",
-    "static/app.ff48942c97ba.js",
+    "static/app.05f6ff566aa8.js",
     "static/data-client.ebca3805a239.mjs",
     "static/dialog-controller.97b08fbd330d.mjs",
     "static/format.d137971714bc.mjs",
@@ -75,7 +75,7 @@
     "static/news-health.02ff0104847a.mjs",
     "static/school-data.7bea4d54d8f6.mjs",
     "static/school-info-ui.5a884734f1a2.mjs",
-    "static/styles.6865d8c9acd0.css",
+    "static/styles.d72df203aab2.css",
     "styles.css",
     "sw.js"
   ]

@@ -46,6 +46,37 @@ def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
+def render_school_switch(config, schools, active):
+    """Static school links, so the hero does not shift when the data loads."""
+    links = []
+    for school in schools:
+        slug = html.escape(config["schoolMeta"][school]["slug"], quote=True)
+        if school == active:
+            attributes = 'class="school-tab active" aria-current="page"'
+        else:
+            attributes = 'class="school-tab"'
+        links.append(f'<a {attributes} href="{slug}/">{html.escape(school)}</a>')
+    return "".join(links)
+
+
+def render_category_filters(config, school):
+    """Static category pills in the same markup as renderFilters in app.js, so the feed does not shift when the data loads."""
+    names = []
+    for source in config["sources"]:
+        if (source.get("school") == school or school in source.get("schools", [])) and source["name"] not in names:
+            names.append(source["name"])
+    categories = [("__all", "全部")]
+    for name in names:
+        category_id = config["categoryIds"].get(name)
+        if not category_id:
+            raise BuildError(f"缺少分類識別碼：{name}")
+        categories.append((category_id, name))
+    return "".join(
+        f'<label class="filter"><input type="checkbox" value="{html.escape(category_id, quote=True)}"><span>{html.escape(name)}</span></label>'
+        for category_id, name in categories
+    )
+
+
 def plan_site(root=ROOT):
     root = Path(root)
     config = json.loads(read_source(root, "config.json"))
@@ -110,6 +141,8 @@ def plan_site(root=ROOT):
         }
         values = {key: value if key == "base_tag" else html.escape(value, quote=True) for key, value in values.items()}
         values['school_info_content'] = render_info(school_info, meta['slug'])
+        values['school_switch'] = render_school_switch(config, schools, name)
+        values['category_filters'] = render_category_filters(config, name)
         generated[relative] = template.substitute(values).encode("utf-8")
         pages.append(relative)
     shell = ["./"] + [f"./{slug}/" for slug in slugs] + ["./" + path for path in sorted(assets.values())]
