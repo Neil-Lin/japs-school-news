@@ -48,7 +48,7 @@ GitHub排程可能延遲；本表是排程時間，並非準時完成保證。�
 
 ## 本機與CI
 
-CI固定使用Node22、Python3.12，定義在 `.github/actions/setup/action.yml`；本機版本寫在 `.python-version`，`check_project.py` 遇到較舊的Python會直接停止並說明。網站執行不依賴npm套件；只有瀏覽器測試需安裝鎖定版本的開發依賴。Dependabot每月提供npm與Actions更新PR，仍須通過檢查再合併。
+CI固定使用Node26、Python3.12，定義在 `.github/actions/setup/action.yml`；本機版本寫在 `.python-version`，`check_project.py` 遇到較舊的Python會直接停止並說明。網站執行不依賴npm套件；只有瀏覽器測試需安裝鎖定版本的開發依賴。Dependabot每月提供npm與Actions更新PR，仍須通過檢查再合併。
 
 ```sh
 python3 scripts/build_site.py

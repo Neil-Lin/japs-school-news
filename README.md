@@ -6,7 +6,7 @@
 
 以 GitHub Pages 發布的學校消息彙整頁面，預定每日臺灣時間 10:30、16:30 由 GitHub Actions 檢查 RSS 資料；排程可能延遲，實際成功檢查時間以頁面「最近檢查」為準。資料保留最近一年，來源錯誤會寫入 `articles.json` 並在 workflow 中顯示。
 
-本機需 Python 3.12+（版本寫在 `.python-version`）與 Node.js 22+，與 CI 相同；macOS 內建的 `python3` 太舊時，可用 `uv run python <腳本>` 執行。執行 `python3 scripts/update_feed.py` 可更新資料並自動產生分校檔；網站會依學校、分類與關鍵字搜尋顯示發布時間、標題、原文連結或內容摘要，並顯示各校今日新增筆數與來源更新狀態。前端設定集中在 `config.json`，資料版本寫在 `data/version.json`，各校精簡公告位於 `data/schools/<slug>.json`；頁面只下載當校的一年份資料，內容未變時重用快取。
+本機需 Python 3.12+（版本寫在 `.python-version`）與 Node.js 26+，與 CI 相同；macOS 內建的 `python3` 太舊時，可用 `uv run python <腳本>` 執行。執行 `python3 scripts/update_feed.py` 可更新資料並自動產生分校檔；網站會依學校、分類與關鍵字搜尋顯示發布時間、標題、原文連結或內容摘要，並顯示各校今日新增筆數與來源更新狀態。前端設定集中在 `config.json`，資料版本寫在 `data/version.json`，各校精簡公告位於 `data/schools/<slug>.json`；頁面只下載當校的一年份資料，內容未變時重用快取。
 
 部署前會執行完整離線檢查，包含設定、產生頁面、程式、公告欄位、附件格式、網址與重複 ID；RSS 更新後會再驗證一次，驗證失敗就不會發布新資料。臺北市教育局來源因網站憑證與 Python TLS 相容性問題，使用仍會驗證憑證的 `curl` 抓取，其餘來源維持 Python 抓取。
 
@@ -81,7 +81,7 @@ Hero 的「今日午餐」開啟桌機視窗／手機全螢幕視窗，依供餐
 
 ## GitHub Actions
 
-六條工作流程共用 `.github/actions/setup/action.yml` 的 Node.js 22／Python 3.12。網站本身不需要npm套件；瀏覽器回歸測試使用鎖定版本的Playwright開發依賴：
+六條工作流程共用 `.github/actions/setup/action.yml` 的 Node.js 26／Python 3.12。網站本身不需要npm套件；瀏覽器回歸測試使用鎖定版本的Playwright開發依賴：
 
 | 工作流程 | 觸發與責任 |
 | --- | --- |
