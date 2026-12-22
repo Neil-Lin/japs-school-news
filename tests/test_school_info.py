@@ -25,7 +25,8 @@ class SchoolInfoTests(unittest.TestCase):
             self.assertIn(item['address'], rendered)
             self.assertIn('tel:' + item['phone'].replace('-', ''), rendered)
             self.assertIn('並非即時開放狀態', rendered)
-            self.assertIn('2026/11/18', rendered)
+            for review in item['reviews'].values():
+                self.assertIn(review['checkedOn'].replace('-', '/'), rendered)
             self.assertIn('schoolOpeningNotices', rendered)
         self.assertIn('18:30–21:30', render_info(self.data, 'renai'))
         self.assertIn('因施工未開放', render_info(self.data, 'dunhua'))
@@ -46,7 +47,8 @@ class SchoolInfoTests(unittest.TestCase):
         data['schools']['renai']['reviews']['opening']['checkedOn'] = '2026-10-01'
         rendered = render_info(data, 'renai')
         self.assertIn('data-review-date="2026-10-01"', rendered)
-        self.assertIn('data-review-date="2026-11-18"', rendered)
+        contact_date = data['schools']['renai']['reviews']['contact']['checkedOn']
+        self.assertIn(f'data-review-date="{contact_date}"', rendered)
         self.assertNotIn('2026-10-01', render_info(data, 'boai'))
 
     def test_invalid_sources_and_school_identity_fail_before_rendering(self):
