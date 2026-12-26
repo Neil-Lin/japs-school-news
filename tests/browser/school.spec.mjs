@@ -159,12 +159,15 @@ test('320px and 390px layouts fit, review dates show without enlarging homepage'
 
 test('review dates become overdue without rebuilding or adding homepage controls', async ({page}) => {
   await ready(page);
-  await page.clock.setFixedTime(new Date('2027-01-01T12:00:00+08:00'));
+  const {reviewDate, reviewDays} = await page.locator('[data-review-date]').first().evaluate(node => ({...node.dataset}));
+  const overdue = new Date(reviewDate + 'T12:00:00+08:00');
+  overdue.setUTCDate(overdue.getUTCDate() + Number(reviewDays) + 1);
+  await page.clock.setFixedTime(overdue);
   await page.locator('#schoolInfoOpen').click();
   await expect(page.locator('[data-review-summary]')).toHaveText('・有資料待重新查核');
   await page.locator('.school-info-provenance > summary').click();
   await expect(page.locator('[data-review-status]').first()).toHaveText('・待重新查核');
-  await expect(page.locator('[data-review-date] time').first()).toHaveText('2026/11/18');
+  await expect(page.locator('[data-review-date] time').first()).toHaveText(reviewDate.replaceAll('-', '/'));
 });
 
 test('an old menu date is rejected even with the correct school identity', async ({page, context}) => {
