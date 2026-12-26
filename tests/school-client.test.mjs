@@ -186,3 +186,42 @@ test('per-school network requests time out and use the matching saved snapshot',
   const hanging = async (_url, {signal}) => new Promise((_resolve, reject) => signal.addEventListener('abort', () => reject(new DOMException('timeout', 'AbortError')), {once: true}));
   assert.equal((await load('renai', storage, hanging, {timeoutMs: 5})).mode, 'cached');
 });
+
+test('a transient version/body race succeeds on its single retry', async () => {
+  const old = await publication(); const raw = rawData(); raw.articles[0].title = '仁愛新公告'; const next = await publication(raw);
+  const online = server(next); let manifests = 0;
+  const fetcher = async url => url.endsWith('/version.json') && ++manifests === 1
+    ? new Response(JSON.stringify(old.version)) : online.fetcher(url);
+  const result = await load('renai', memoryStorage(), fetcher);
+  assert.equal(result.mode, 'network'); assert.equal(result.data.articles[0].title, '仁愛新公告'); assert.equal(manifests, 2);
+});
+
+test('denied cache storage still permits network reads and reports that nothing was saved', async () => {
+  const denied = {async open() { throw new Error('storage denied'); }, async keys() { throw new Error('storage denied'); }};
+  const result = await load('renai', denied, server(await publication()).fetcher);
+  assert.equal(result.mode, 'network'); assert.equal(result.cacheAvailable, false);
+  await assert.rejects(load('renai', denied, offline), {code: 'school-data-unavailable'});
+});
+
+test('timestamp-only publications remain readable and cacheable', async () => {
+  const storage = memoryStorage(); const pub = await publication();
+  delete pub.raw.schemaVersion; pub.version = {updatedAt: pub.raw.updatedAt};
+  assert.equal((await load('renai', storage, server(pub).fetcher)).mode, 'network');
+  assert.equal((await load('renai', storage, offline)).mode, 'cached');
+});
+
+test('an unchanged body still adopts new source errors from the manifest', async () => {
+  const storage = memoryStorage(); const pub = await publication(); await load('renai', storage, server(pub).fetcher);
+  pub.version.sourceStatus = pub.version.sourceStatus.map((item, index) => index ? item : {...item, status: 'error'});
+  const online = server(pub); const result = await load('renai', storage, online.fetcher);
+  assert.deepEqual(online.calls, ['/news/data/version.json']);
+  assert.equal(result.data.sourceStatus.find(item => item.id === 'r-general').status, 'error');
+});
+
+test('a missing or malformed school slug is rejected before any request', async () => {
+  for (const slug of [undefined, '', '../renai']) {
+    const online = server(await publication());
+    await assert.rejects(load(slug, memoryStorage(), online.fetcher), /學校識別碼無效/);
+    assert.deepEqual(online.calls, []);
+  }
+});

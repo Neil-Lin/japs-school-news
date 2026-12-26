@@ -52,66 +52,6 @@ function combine(config, data, version) {
   return {config, data: {...data, ...metadata}};
 }
 
-async function loadArchiveSnapshot({
-  baseURL, fetcher = fetch, storage = globalThis.caches, timeoutMs = 8000,
-  now = () => new Date().toISOString(),
-} = {}) {
-  const root = new URL('./', baseURL);
-  const snapshotKey = new URL('data/offline-snapshot', root).href;
-  let cache;
-  let saved;
-  try {
-    cache = await storage?.open(snapshotCacheName(root.href));
-    const response = await cache?.match(snapshotKey);
-    if (response) {
-      const candidate = await response.json();
-      await verify(candidate.config, candidate.data, candidate.version);
-      saved = candidate;
-    }
-  } catch {
-    // Storage may be denied, full, or contain a corrupt entry. Online reads still work.
-  }
-
-  const fetchJSON = path => requestJSON(fetcher, new URL(path, root).href, timeoutMs);
-
-  let failure;
-  // Retry once for a manifest/body race during deployment, never retry indefinitely.
-  for (let attempt = 0; attempt < 2; attempt++) {
-    try {
-      const version = await fetchJSON('data/version.json');
-      const modern = version.schemaVersion === 2;
-      const sameData = saved && modern && saved.version.schemaVersion === 2 && version.dataVersion === saved.version.dataVersion;
-      const sameConfig = saved && modern && saved.version.schemaVersion === 2 && version.configVersion === saved.version.configVersion;
-      const [config, data] = await Promise.all([
-        sameConfig ? saved.config : fetchJSON('config.json' + (modern ? '?v=' + encodeURIComponent(version.configVersion || '') : '')),
-        sameData ? saved.data : fetchJSON('data/articles.json?v=' + encodeURIComponent(version.dataVersion || version.updatedAt || '')),
-      ]);
-      await verify(config, data, version);
-      const bundle = {...combine(config, data, version), version, savedAt: now()};
-      let cacheAvailable = false;
-      if (cache) {
-        try {
-          // One key, one complete bundle. A failed write leaves the previous snapshot intact.
-          await cache.put(snapshotKey, new Response(JSON.stringify(bundle), {headers: {'Content-Type': 'application/json'}}));
-          cacheAvailable = true;
-        } catch {
-          // A quota failure must not turn a valid online response into a loading failure.
-        }
-      }
-      return {...combine(config, data, version), mode: 'network', cacheAvailable, savedAt: bundle.savedAt};
-    } catch (error) {
-      failure = error;
-      // Network failures already have a fallback; reserve the retry for version races.
-      if (error.name === 'AbortError' || !String(error.message).includes('版本')) break;
-    }
-  }
-  if (saved) {
-    return {...combine(saved.config, saved.data, saved.version), mode: 'cached', cacheAvailable: true,
-      savedAt: saved.savedAt, failure: failure?.message || '連線失敗'};
-  }
-  throw failure || new Error('沒有可用的離線資料');
-}
-
 function schoolEntry(version, slug) {
   const entry = version.schools?.[slug];
   if (version.schemaVersion !== 2 || version.schoolDataSchemaVersion !== 1 || !entry
@@ -183,9 +123,9 @@ async function findCachedConfig(cache) {
   return undefined;
 }
 
-async function loadSchoolSnapshot({baseURL, schoolSlug: slug, fetcher = fetch, storage = globalThis.caches,
+export async function loadSnapshot({baseURL, schoolSlug: slug, fetcher = fetch, storage = globalThis.caches,
   timeoutMs = 8000, now = () => new Date().toISOString()}) {
-  if (!/^[a-z][a-z0-9-]*$/.test(slug)) throw new Error('學校識別碼無效');
+  if (typeof slug !== 'string' || !/^[a-z][a-z0-9-]*$/.test(slug)) throw new Error('學校識別碼無效');
   const root = new URL('./', baseURL);
   const keyFor = name => new URL('data/offline-snapshot/' + name, root).href;
   let cache;
@@ -284,8 +224,4 @@ async function loadSchoolSnapshot({baseURL, schoolSlug: slug, fetcher = fetch, s
   error.schoolSlug = slug;
   error.cause = failure;
   throw error;
-}
-
-export async function loadSnapshot(options = {}) {
-  return options.schoolSlug === undefined ? loadArchiveSnapshot(options) : loadSchoolSnapshot(options);
 }

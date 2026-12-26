@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "assets": {
-    "app.js": "static/app.05f6ff566aa8.js",
-    "data-client.mjs": "static/data-client.ebca3805a239.mjs",
+    "app.js": "static/app.7beba894fed2.js",
+    "data-client.mjs": "static/data-client.58e283d06385.mjs",
     "dialog-controller.mjs": "static/dialog-controller.97b08fbd330d.mjs",
     "format.mjs": "static/format.d137971714bc.mjs",
     "lunch-client.mjs": "static/lunch-client.01a864fa15b3.mjs",
@@ -14,7 +14,7 @@
     "school-info-ui.mjs": "static/school-info-ui.5a884734f1a2.mjs",
     "styles.css": "static/styles.d72df203aab2.css"
   },
-  "shellVersion": "4de7875a4867fc30",
+  "shellVersion": "9914d89cea3a0fee",
   "pages": [
     "index.html",
     "renai/index.html",
@@ -64,8 +64,8 @@
     "renai/index.html",
     "school-data.mjs",
     "school-info-ui.mjs",
-    "static/app.05f6ff566aa8.js",
-    "static/data-client.ebca3805a239.mjs",
+    "static/app.7beba894fed2.js",
+    "static/data-client.58e283d06385.mjs",
     "static/dialog-controller.97b08fbd330d.mjs",
     "static/format.d137971714bc.mjs",
     "static/lunch-client.01a864fa15b3.mjs",
