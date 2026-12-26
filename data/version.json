@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "087cc8287e7e5a64ea306ed6d2e0e164715b7f957d4f36811635393895301acd",
+  "dataVersion": "c3dd3c79375afd9a1237d763dbadcaf7a6c9f9bf8d02b751a2cd59b4fd776c23",
   "configVersion": "e655b799fc152b4c4258f19554bbd5607c524995e4666810f3ee9d5e63d5b639",
-  "updatedAt": "2026-12-25T09:16:22.971664+00:00",
-  "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+  "updatedAt": "2026-12-26T08:51:36.143550+00:00",
+  "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
   "sourceStatus": [
     {
       "id": "boai-epidemic-info",
@@ -11,8 +11,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 26,
       "status": "ok",
       "itemCount": 26,
@@ -26,8 +26,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -41,8 +41,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -56,8 +56,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -71,8 +71,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 62,
       "status": "ok",
       "itemCount": 62,
@@ -86,8 +86,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 18,
       "status": "ok",
       "itemCount": 18,
@@ -101,9 +101,9 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
-      "previousItemCount": 28,
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
+      "previousItemCount": 30,
       "status": "ok",
       "itemCount": 30,
       "lastSuccessfulItemCount": 30,
@@ -116,8 +116,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 4,
       "status": "ok",
       "itemCount": 4,
@@ -131,8 +131,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 48,
       "status": "ok",
       "itemCount": 48,
@@ -146,8 +146,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 9,
       "status": "ok",
       "itemCount": 9,
@@ -161,8 +161,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 33,
       "status": "warning",
       "itemCount": 33,
@@ -178,12 +178,12 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
-      "previousItemCount": 79,
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
+      "previousItemCount": 76,
       "status": "warning",
-      "itemCount": 76,
-      "lastSuccessfulItemCount": 76,
+      "itemCount": 75,
+      "lastSuccessfulItemCount": 75,
       "warnings": [
         "來源內文含 4 個 XML 不允許的控制字元（U+000B），已轉為空白並通過完整 XML 驗證。"
       ],
@@ -195,8 +195,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "warning",
       "itemCount": 100,
@@ -212,8 +212,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 7,
       "status": "ok",
       "itemCount": 7,
@@ -227,8 +227,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -242,8 +242,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 15,
       "status": "ok",
       "itemCount": 15,
@@ -257,8 +257,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 1,
       "status": "ok",
       "itemCount": 1,
@@ -272,8 +272,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -287,8 +287,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 24,
       "status": "ok",
       "itemCount": 24,
@@ -302,8 +302,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -317,8 +317,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 11,
       "status": "ok",
       "itemCount": 11,
@@ -332,12 +332,12 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 87,
       "status": "ok",
-      "itemCount": 87,
-      "lastSuccessfulItemCount": 87,
+      "itemCount": 85,
+      "lastSuccessfulItemCount": 85,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -347,8 +347,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -362,8 +362,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -377,8 +377,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 57,
       "status": "ok",
       "itemCount": 57,
@@ -392,8 +392,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -407,8 +407,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 87,
       "status": "ok",
       "itemCount": 87,
@@ -422,8 +422,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 48,
       "status": "ok",
       "itemCount": 48,
@@ -437,8 +437,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -452,9 +452,9 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
-      "previousItemCount": 80,
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
+      "previousItemCount": 79,
       "status": "ok",
       "itemCount": 79,
       "lastSuccessfulItemCount": 79,
@@ -467,8 +467,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -482,12 +482,12 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
-      "previousItemCount": 72,
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
+      "previousItemCount": 69,
       "status": "ok",
-      "itemCount": 69,
-      "lastSuccessfulItemCount": 69,
+      "itemCount": 66,
+      "lastSuccessfulItemCount": 66,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -497,8 +497,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 18,
       "status": "ok",
       "itemCount": 18,
@@ -512,8 +512,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -527,8 +527,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -542,8 +542,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -557,8 +557,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -572,8 +572,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 16,
       "status": "ok",
       "itemCount": 16,
@@ -587,8 +587,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 57,
       "status": "ok",
       "itemCount": 57,
@@ -602,8 +602,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 19,
       "status": "ok",
       "itemCount": 19,
@@ -617,8 +617,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 39,
       "status": "ok",
       "itemCount": 39,
@@ -632,8 +632,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 59,
       "status": "ok",
       "itemCount": 59,
@@ -647,8 +647,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -666,8 +666,8 @@
         "博愛國小",
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-25T09:16:22.971664+00:00",
-      "lastSuccessfulAt": "2026-12-25T09:16:22.971664+00:00",
+      "lastAttemptAt": "2026-12-26T08:51:36.143550+00:00",
+      "lastSuccessfulAt": "2026-12-26T08:51:36.143550+00:00",
       "previousItemCount": 50,
       "status": "ok",
       "itemCount": 50,
@@ -682,8 +682,8 @@
     "renai": {
       "school": "仁愛國小",
       "path": "data/schools/renai.json",
-      "dataVersion": "0de63a51cf3fde6e531b4771f547fff28f2a58a828616880cb267f757e8e6ab4",
-      "articleCount": 1258
+      "dataVersion": "2705f302728a4d424f4ce1545bfc8e79f06bde9ae2c47ccc41e155c8243fe88e",
+      "articleCount": 1256
     },
     "jianan": {
       "school": "建安國小",
@@ -694,8 +694,8 @@
     "dunhua": {
       "school": "敦化國小",
       "path": "data/schools/dunhua.json",
-      "dataVersion": "721b8ac988625db39df86b8851d3bf558f89c441197c10c498450a6c9d888d03",
-      "articleCount": 826
+      "dataVersion": "cc569510fe159dacb45eb39fe6b686d367475c2ddde411d9a65d496b141d2fce",
+      "articleCount": 824
     },
     "boai": {
       "school": "博愛國小",
