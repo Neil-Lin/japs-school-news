@@ -1,6 +1,7 @@
 """Shared, offline validation and canonical versioning for feed snapshots."""
 import hashlib
 import json
+import re
 from datetime import datetime
 from urllib.parse import urlsplit
 
@@ -137,75 +138,116 @@ def validate_snapshot(config, data, version):
     return errors
 
 
+def _read_school_articles(school, slug, entry, directory):
+    """Return (articles, errors); articles is None when the file cannot be checked further."""
+    if not isinstance(entry, dict) or entry.get("school") != school or entry.get("path") != f"data/schools/{slug}.json":
+        return None, [f"{school}: 分校資料路徑或學校不符"]
+    try:
+        body = json.loads((directory / "schools" / f"{slug}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        return None, [f"{school}: 分校資料無法讀取（{error}）"]
+    if not isinstance(body, dict) or body.get("kind") != "school-news" or body.get("schemaVersion") != 1 or body.get("school") != school or not isinstance(body.get("articles"), list):
+        return None, [f"{school}: 分校資料格式無效"]
+    articles = body["articles"]
+    if entry.get("articleCount") != len(articles) or entry.get("dataVersion") != content_hash(articles):
+        return articles, [f"{school}: 分校筆數或內容雜湊不符"]
+    return articles, []
+
+
+def _school_content_errors(school, article):
+    errors = []
+    if not isinstance(article.get("title"), str) or not article["title"].strip() or not isinstance(article.get("summary"), str):
+        errors.append(f"{school}: 公告標題或摘要格式無效")
+    try:
+        parsed_date(article.get("published"))
+    except (ValueError, TypeError):
+        errors.append(f"{school}: 分校公告日期無效")
+    if article.get("url") and not valid_url(article["url"]):
+        errors.append(f"{school}: 分校公告網址無效")
+    return errors
+
+
+def _keeps_attachment(attachments, original):
+    """A merged list may add a link to a plain name, but never drop a name or its link."""
+    name = original if isinstance(original, str) else original["name"]
+    link = None if isinstance(original, str) else original.get("url")
+    for item in attachments:
+        if isinstance(item, str):
+            if item == name and not link:
+                return True
+        elif item.get("name") == name and (not link or item.get("url") == link):
+            return True
+    return False
+
+
+def _attachment_errors(school, article, origin, raw):
+    return [
+        f"{school}: 合併後遺失附件 {original if isinstance(original, str) else original['name']}"
+        for original in raw.get("attachments", [])
+        for merged in (origin.get("attachments", []), article.get("attachments", []))
+        if not _keeps_attachment(merged, original)
+    ]
+
+
+def _origin_errors(school, article, sources, originals):
+    """Return (errors, IDs of the raw articles this merged article accounts for)."""
+    source_ids = article.get("sourceIds")
+    origins = article.get("origins")
+    if not isinstance(source_ids, list) or not source_ids or not isinstance(origins, list) or not origins:
+        return [f"{school}: 公告缺少原始來源"], []
+    errors = []
+    for source_id in source_ids:
+        source = sources.get(source_id)
+        if not source or school not in source.get("schools", [source.get("school")]):
+            errors.append(f"{school}: 混入其他學校或未知來源")
+    covered = []
+    origin_sources = set()
+    for origin in origins:
+        raw = originals.get(origin.get("id")) if isinstance(origin, dict) else None
+        if not raw or origin.get("sourceId") != raw["sourceId"] or origin.get("url", "") != raw.get("url", ""):
+            errors.append(f"{school}: 原始公告對應錯誤")
+            continue
+        covered.append(raw["id"])
+        origin_sources.add(origin["sourceId"])
+        errors.extend(_attachment_errors(school, article, origin, raw))
+    if set(source_ids) != origin_sources:
+        errors.append(f"{school}: 分類與原始來源不一致")
+    return errors, covered
+
+
+def _school_articles_errors(school, articles, sources, originals):
+    errors = []
+    covered = []
+    seen = set()
+    for article in articles:
+        if not isinstance(article, dict) or not isinstance(article.get("id"), str) or article["id"] in seen:
+            errors.append(f"{school}: 公告 ID 無效或重複")
+            continue
+        seen.add(article["id"])
+        errors.extend(_school_content_errors(school, article))
+        origin_errors, origin_ids = _origin_errors(school, article, sources, originals)
+        errors.extend(origin_errors)
+        covered.extend(origin_ids)
+    if set(covered) != set(originals) or len(covered) != len(set(covered)):
+        errors.append(f"{school}: 分校輸出遺失或重複原始公告")
+    return errors
+
+
 def validate_school_artifacts(config, data, version, directory):
     """Validate content hashes and lossless origin coverage for per-school outputs."""
-    import re
-    errors = []
     entries = version.get("schools")
     slugs = {config.get("schoolMeta", {}).get(school, {}).get("slug"): school for school in config["schools"]}
     if version.get("schoolDataSchemaVersion") != 1 or not isinstance(entries, dict) or set(entries) != set(slugs):
         return ["分校版本清單缺少學校或格式版本不符"]
     sources = {source["id"]: source for source in config["sources"]}
+    errors = []
     for slug, school in slugs.items():
         if not isinstance(slug, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", slug):
             errors.append("學校 slug 格式無效")
             continue
-        entry = entries[slug]
-        if not isinstance(entry, dict) or entry.get("school") != school or entry.get("path") != f"data/schools/{slug}.json":
-            errors.append(f"{school}: 分校資料路徑或學校不符")
-            continue
-        try:
-            body = json.loads((directory / "schools" / f"{slug}.json").read_text(encoding="utf-8"))
-        except (OSError, ValueError) as error:
-            errors.append(f"{school}: 分校資料無法讀取（{error}）")
-            continue
-        if not isinstance(body, dict) or body.get("kind") != "school-news" or body.get("schemaVersion") != 1 or body.get("school") != school or not isinstance(body.get("articles"), list):
-            errors.append(f"{school}: 分校資料格式無效")
-            continue
-        articles = body["articles"]
-        if entry.get("articleCount") != len(articles) or entry.get("dataVersion") != content_hash(articles):
-            errors.append(f"{school}: 分校筆數或內容雜湊不符")
-        originals = {article["id"]: article for article in data["articles"] if school in article["schools"]}
-        covered = []
-        seen = set()
-        for article in articles:
-            if not isinstance(article, dict) or not isinstance(article.get("id"), str) or article["id"] in seen:
-                errors.append(f"{school}: 公告 ID 無效或重複")
-                continue
-            seen.add(article["id"])
-            if not isinstance(article.get("title"), str) or not article["title"].strip() or not isinstance(article.get("summary"), str):
-                errors.append(f"{school}: 公告標題或摘要格式無效")
-            try:
-                parsed_date(article.get("published"))
-            except (ValueError, TypeError):
-                errors.append(f"{school}: 分校公告日期無效")
-            if article.get("url") and not valid_url(article["url"]):
-                errors.append(f"{school}: 分校公告網址無效")
-            source_ids = article.get("sourceIds")
-            origins = article.get("origins")
-            if not isinstance(source_ids, list) or not source_ids or not isinstance(origins, list) or not origins:
-                errors.append(f"{school}: 公告缺少原始來源")
-                continue
-            for source_id in source_ids:
-                source = sources.get(source_id)
-                if not source or school not in source.get("schools", [source.get("school")]):
-                    errors.append(f"{school}: 混入其他學校或未知來源")
-            origin_sources = set()
-            for origin in origins:
-                raw = originals.get(origin.get("id")) if isinstance(origin, dict) else None
-                if not raw or origin.get("sourceId") != raw["sourceId"] or origin.get("url", "") != raw.get("url", ""):
-                    errors.append(f"{school}: 原始公告對應錯誤")
-                    continue
-                covered.append(raw["id"])
-                origin_sources.add(origin["sourceId"])
-                for original in raw.get("attachments", []):
-                    name = original if isinstance(original, str) else original["name"]
-                    link = None if isinstance(original, str) else original.get("url")
-                    for attachment_list in (origin.get("attachments", []), article.get("attachments", [])):
-                        if not any((item if isinstance(item, str) else item.get("name")) == name and (not link or isinstance(item, dict) and item.get("url") == link) for item in attachment_list):
-                            errors.append(f"{school}: 合併後遺失附件 {name}")
-            if set(source_ids) != origin_sources:
-                errors.append(f"{school}: 分類與原始來源不一致")
-        if set(covered) != set(originals) or len(covered) != len(set(covered)):
-            errors.append(f"{school}: 分校輸出遺失或重複原始公告")
+        articles, read_errors = _read_school_articles(school, slug, entries[slug], directory)
+        errors.extend(read_errors)
+        if articles is not None:
+            originals = {article["id"]: article for article in data["articles"] if school in article["schools"]}
+            errors.extend(_school_articles_errors(school, articles, sources, originals))
     return errors
