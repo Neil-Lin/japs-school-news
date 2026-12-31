@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T09:39:10.336992+00:00",
-  "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+  "updatedAt": "2026-12-31T09:39:30.437498+00:00",
+  "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
   "errors": [],
   "sourceStatus": [
     {
@@ -10,8 +10,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 26,
       "status": "ok",
       "itemCount": 26,
@@ -25,8 +25,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -40,8 +40,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -55,8 +55,8 @@
       "schools": [
         "博愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -70,12 +70,12 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 62,
       "status": "ok",
-      "itemCount": 62,
-      "lastSuccessfulItemCount": 62,
+      "itemCount": 61,
+      "lastSuccessfulItemCount": 61,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -85,12 +85,12 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 19,
       "status": "ok",
-      "itemCount": 19,
-      "lastSuccessfulItemCount": 19,
+      "itemCount": 18,
+      "lastSuccessfulItemCount": 18,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -100,8 +100,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 30,
       "status": "ok",
       "itemCount": 30,
@@ -115,8 +115,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 4,
       "status": "ok",
       "itemCount": 4,
@@ -130,12 +130,12 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 48,
       "status": "ok",
-      "itemCount": 48,
-      "lastSuccessfulItemCount": 48,
+      "itemCount": 47,
+      "lastSuccessfulItemCount": 47,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -145,9 +145,9 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
-      "previousItemCount": 9,
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
+      "previousItemCount": 10,
       "status": "ok",
       "itemCount": 10,
       "lastSuccessfulItemCount": 10,
@@ -160,8 +160,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 33,
       "status": "warning",
       "itemCount": 33,
@@ -177,12 +177,12 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
-      "previousItemCount": 76,
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
+      "previousItemCount": 77,
       "status": "warning",
-      "itemCount": 77,
-      "lastSuccessfulItemCount": 77,
+      "itemCount": 74,
+      "lastSuccessfulItemCount": 74,
       "warnings": [
         "來源內文含 4 個 XML 不允許的控制字元（U+000B），已轉為空白並通過完整 XML 驗證。"
       ],
@@ -194,8 +194,8 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "warning",
       "itemCount": 100,
@@ -211,12 +211,12 @@
       "schools": [
         "敦化國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 7,
       "status": "ok",
-      "itemCount": 7,
-      "lastSuccessfulItemCount": 7,
+      "itemCount": 6,
+      "lastSuccessfulItemCount": 6,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -226,8 +226,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -241,8 +241,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 15,
       "status": "ok",
       "itemCount": 15,
@@ -256,8 +256,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 1,
       "status": "ok",
       "itemCount": 1,
@@ -271,8 +271,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -286,8 +286,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 24,
       "status": "ok",
       "itemCount": 24,
@@ -301,8 +301,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -316,12 +316,12 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 11,
       "status": "ok",
-      "itemCount": 11,
-      "lastSuccessfulItemCount": 11,
+      "itemCount": 12,
+      "lastSuccessfulItemCount": 12,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -331,12 +331,12 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 85,
       "status": "ok",
-      "itemCount": 85,
-      "lastSuccessfulItemCount": 85,
+      "itemCount": 81,
+      "lastSuccessfulItemCount": 81,
       "warnings": [],
       "consecutiveFailures": 0
     },
@@ -346,8 +346,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -361,8 +361,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -376,8 +376,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 57,
       "status": "ok",
       "itemCount": 57,
@@ -391,8 +391,8 @@
       "schools": [
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -406,8 +406,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 87,
       "status": "ok",
       "itemCount": 87,
@@ -421,8 +421,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 48,
       "status": "ok",
       "itemCount": 48,
@@ -436,8 +436,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -451,9 +451,9 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
-      "previousItemCount": 82,
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
+      "previousItemCount": 83,
       "status": "ok",
       "itemCount": 83,
       "lastSuccessfulItemCount": 83,
@@ -466,8 +466,8 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -481,9 +481,9 @@
       "schools": [
         "建安國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
-      "previousItemCount": 66,
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
+      "previousItemCount": 67,
       "status": "ok",
       "itemCount": 67,
       "lastSuccessfulItemCount": 67,
@@ -496,8 +496,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 18,
       "status": "ok",
       "itemCount": 18,
@@ -511,8 +511,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -526,8 +526,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -541,8 +541,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -556,8 +556,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -571,8 +571,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 16,
       "status": "ok",
       "itemCount": 16,
@@ -586,9 +586,9 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
-      "previousItemCount": 57,
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
+      "previousItemCount": 58,
       "status": "ok",
       "itemCount": 58,
       "lastSuccessfulItemCount": 58,
@@ -601,9 +601,9 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
-      "previousItemCount": 19,
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
+      "previousItemCount": 18,
       "status": "ok",
       "itemCount": 18,
       "lastSuccessfulItemCount": 18,
@@ -616,8 +616,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 39,
       "status": "ok",
       "itemCount": 39,
@@ -631,8 +631,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 59,
       "status": "ok",
       "itemCount": 59,
@@ -646,8 +646,8 @@
       "schools": [
         "仁愛國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 100,
       "status": "ok",
       "itemCount": 100,
@@ -665,8 +665,8 @@
         "博愛國小",
         "光復國小"
       ],
-      "lastAttemptAt": "2026-12-30T09:39:10.336992+00:00",
-      "lastSuccessfulAt": "2026-12-30T09:39:10.336992+00:00",
+      "lastAttemptAt": "2026-12-31T09:39:30.437498+00:00",
+      "lastSuccessfulAt": "2026-12-31T09:39:30.437498+00:00",
       "previousItemCount": 50,
       "status": "ok",
       "itemCount": 50,
@@ -676,6 +676,284 @@
     }
   ],
   "articles": [
+    {
+      "id": "guangfu-school-contests:6b361869e3c1594ab3d7e5d1",
+      "sourceId": "guangfu-school-contests",
+      "guid": "6b361869e3c1594ab3d7e5d1",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "校內競賽",
+      "title": "115學年度校內科學展覽得獎名單(公告版)",
+      "published": "2026-12-31T08:53:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b361869e3c1594ab3d7e5d1?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=yEymbKs3017&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [
+        "115學年度校內科學展覽得獎名單(公告版).pdf"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "boai-latest:6b361411244f19490d5ce7be",
+      "sourceId": "boai-latest",
+      "guid": "6b361411244f19490d5ce7be",
+      "schools": [
+        "博愛國小"
+      ],
+      "source": "最新消息",
+      "title": "轉知:勤益科技大學辦理2027年第21屆台灣智慧型機器人大賽",
+      "published": "2026-12-31T08:33:00+00:00",
+      "url": "https://www.baps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/gg4ftPp2824/6b361411244f19490d5ce7be?vector=private&static=false",
+      "sourceUrl": "https://www.baps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/gg4ftPp2824?f=normal&%240=zs8Oj4O3919&vector=private&static=false",
+      "siteUrl": "https://www.baps.tp.edu.tw",
+      "attachments": [
+        "台灣智慧型機器人大賽競賽簡章.pdf"
+      ],
+      "summary": "說明： 一、本競賽為全國性科技及教育活動，使學生動手製作機器 人，除可提升學生設計實作與創新研發的能力，更可達到 寓教於樂、積極學習與思考創作之教育目標。 二、競賽資訊如下： (一)競賽日期：116年3月6日(六)。 (二)競賽地點：本校青永館。 (三)報名日期：116年1月7日(四)至116年2月22日(一)。 (四)參加對象：國小、國中、高中高職及大專院校學生。 (五)競賽要點請參閱附件。 (六)相關資訊請至競賽網站：https://tirc-robot.webnode.tw /，或洽本校電機工程系謝銘原教授，04-23924505#7245或 7229，電子信箱：tirc.robot@gmail.com。"
+    },
+    {
+      "id": "renai-external-contests:6b36053bfb1d2145b98b7f7f",
+      "sourceId": "renai-external-contests",
+      "guid": "6b36053bfb1d2145b98b7f7f",
+      "schools": [
+        "仁愛國小"
+      ],
+      "source": "校外競賽",
+      "title": "國立勤益科技大學電機工程系訂於116年3月6日(六)辦理2027年第21屆台灣智慧型機器人大賽",
+      "published": "2026-12-31T07:31:00+00:00",
+      "url": "https://www.japs.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/2X1SWCi0367/6b36053bfb1d2145b98b7f7f?vector=private&static=false",
+      "sourceUrl": "https://www.japs.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/2X1SWCi0367?f=normal&%240=3OcrJ5P5996&vector=private&static=false",
+      "siteUrl": "https://www.japs.tp.edu.tw",
+      "attachments": [
+        "競賽要點.pdf"
+      ],
+      "summary": "一、本競賽為全國性科技及教育活動，使學生動手製作機器人，除可提升學生設計實作與創新研發的能力，更可達到寓教於樂、積極學習與思考創作之教育目標。 二、競賽資訊如下： (一)競賽日期：116年3月6日(六)。 (二)競賽地點：本校青永館。 (三)報名日期：116年1月7日(四)至116年2月22日(一)。 (四)參加對象：國小、國中、高中高職及大專院校學生。 (五)競賽要點請參閱附件。 (六)相關資訊請至競賽網站：https://tirc-robot.webnode.tw/，或洽本校電機工程系謝銘原教授，04-23924505#7245或7229，電子信箱：tirc.robot@gmail.com。"
+    },
+    {
+      "id": "guangfu-external-contests:6b35fdcf43dbdc4433801a4f",
+      "sourceId": "guangfu-external-contests",
+      "guid": "6b35fdcf43dbdc4433801a4f",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "校外競賽",
+      "title": "轉知國立勤益科技大學台灣智慧型機器人大賽",
+      "published": "2026-12-31T07:00:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b35fdcf43dbdc4433801a4f?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=jOHZo998827&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [],
+      "summary": "國立勤益科技大學電機工程系訂於115年3月7日(六)辦理2026年第20屆台灣智慧型機器人大賽，請惠予公告並轉知所屬師生踴躍報名參加，請查照。 一、本競賽為全國性科技及教育活動，使學生動手製作機器人，除可提升學生設計實作與創新研發的能力，更可達到寓教於樂、積極學習與思考創作之教育目標。 二、競賽如下: (一)競賽日期：115年3月7日(六)。 (二)競賽地點：本校青永館。 (三)報名日期：115年1月9日(五)至115年2月23日(一)。 (四)參加對象：國小、國中、高中高職及大專院校學生。 (五)相關資訊請上競賽網站: https://tirc-robot.webnode.tw/ ，或洽本校電機工程系謝銘原教授，04-23924505#7245/7229， tirc.robot@gmail.com 。"
+    },
+    {
+      "id": "guangfu-junior-high-admissions:6b35e2ea2978f33c19a1621c",
+      "sourceId": "guangfu-junior-high-admissions",
+      "guid": "6b35e2ea2978f33c19a1621c",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "國中入學",
+      "title": "轉知:臺北市私立靜修高中國中部招生說明會",
+      "published": "2026-12-31T05:05:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b35e2ea2978f33c19a1621c?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=6T1oIzq7179&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [],
+      "summary": "一、為使 家長與學生充分了解國中部加拿大ESL雙語 課程、全人菁英課程之入學資訊，舉辦招生說明會，如下 列，協助公告相關資訊，並鼓勵對課程有興趣之 親師生參加。 (一) 第二場說明會：116年01月24日(日)上午09:20-11: 20。 (二) 第三場說明會：116年03月07日(日)上午09:20-11: 20。 二、國中部招生說明會地點：臺北市大同區寧夏路72號。 三、報名方式：請至靜修中學網頁報名（www.bish.tp.edu. tw）。 四、國中部116學年招生資料雲端分享資料匣：https://reurl. cc/3yba19"
+    },
+    {
+      "id": "guangfu-external-contests:6b35d330931fb437a2e4585a",
+      "sourceId": "guangfu-external-contests",
+      "guid": "6b35d330931fb437a2e4585a",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "校外競賽",
+      "title": "轉知:115學年度百齡高中社區之美雙溪公園寫生比賽",
+      "published": "2026-12-31T03:58:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b35d330931fb437a2e4585a?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=jOHZo998827&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [],
+      "summary": "一、比賽時間：116年2月20日（星期六）上午8時30分至12時 整。 二、比賽地點：臺北市雙溪公園內（臺北市士林區福林路307號），遇雨照常舉行。 三、參加對象：國小中、高年級學生。 四、線上報名：即日起至116年2月12日（星期五）下午5時截 止。 五、報名網址： https://forms.gle/pyrNbk8MykCvXWuVA 。"
+    },
+    {
+      "id": "jianan-administration:6b35cfd228ec82364ad8dd73",
+      "sourceId": "jianan-administration",
+      "guid": "6b35cfd228ec82364ad8dd73",
+      "schools": [
+        "建安國小"
+      ],
+      "source": "行政公告",
+      "title": "本校事務組長徵才訊息公告",
+      "published": "2026-12-31T03:36:00+00:00",
+      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6b35cfd228ec82364ad8dd73?vector=private&static=false",
+      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=2rEsyLS9623&vector=private&static=false",
+      "siteUrl": "https://www.jnps.tp.edu.tw",
+      "attachments": [
+        "1151231甄選簡章_總務處事務組長.docx"
+      ],
+      "summary": "本校誠徵總務處事務組長1名，報名期限自即日起至116年1月10日止， 請至行政院人事行政總處「事求人」網頁－於頁面下方點選「我要應徵」，連結至職缺應徵系統，確認「我的簡歷」及「我的履歷」內容無誤，並點選【應徵職缺】依序進行本職缺應徵及完成授權取得履歷資料。 應徵資格及工作項目等詳如附件簡章。"
+    },
+    {
+      "id": "guangfu-school-announcements:6b35cc8f877408362fba193e",
+      "sourceId": "guangfu-school-announcements",
+      "guid": "6b35cc8f877408362fba193e",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "學校公告",
+      "title": "115學年度第二學期課外社團第二階段繳費通知單標題誤植說明",
+      "published": "2026-12-31T03:26:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b35cc8f877408362fba193e?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=UFKVG9l8827&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [],
+      "summary": "各位家長您好： 有關本校115學年度第二學期課外社團第二階段繳費通知單，因系統列印之最上方標題誤植，特此公告說明。 本次繳費通知單僅標題有誤，並不影響繳費作業，通知單上的收費項目及金額皆正確無誤，請家長安心依通知單所列金額及期限完成繳費。 造成不便，敬請見諒，感謝各位家長的配合。"
+    },
+    {
+      "id": "jianan-honors:6b35bad70a14982fe3df4a4c",
+      "sourceId": "jianan-honors",
+      "guid": "6b35bad70a14982fe3df4a4c",
+      "schools": [
+        "建安國小"
+      ],
+      "source": "榮譽榜",
+      "title": "恭喜本校學生參加115年全國中正盃武國術聯賽榮獲佳績！",
+      "published": "2026-12-31T02:09:00+00:00",
+      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6b35bad70a14982fe3df4a4c?vector=private&static=false",
+      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=AQoMNBw7626&vector=private&static=false",
+      "siteUrl": "https://www.jnps.tp.edu.tw",
+      "attachments": [],
+      "summary": "恭喜本校學生參加115年全國中正盃武國術聯賽榮獲佳績！ 205班 陳君豪 參加 國小低年級組男子 傳統北拳第一類(內勁透力類) 榮獲 第一名 405班 余則諒 參加 國小中年級組男子 傳統北拳第一類(內勁透力類) 榮獲 第一名 613班 黃祥鈞 參加 國小高年級組男子 傳統北拳第一類(內勁透力類) 榮獲 第二名 601班 藍思承 參加 國小高年級組男子 傳統北拳第一類(內勁透力類) 榮獲 第三名 510班 游悅劭 參加 國小高年級組男子 傳統北拳第一類(內勁透力類) 榮獲 第四名 感謝林駿穎教練的辛勤指導"
+    },
+    {
+      "id": "jianan-administration:6b35b98690a4ec2e84547e9b",
+      "sourceId": "jianan-administration",
+      "guid": "6b35b98690a4ec2e84547e9b",
+      "schools": [
+        "建安國小"
+      ],
+      "source": "行政公告",
+      "title": "轉知衛生福利部辦理「116年度疑似或社區精神病人照護優化計畫」",
+      "published": "2026-12-31T02:07:00+00:00",
+      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6b35b98690a4ec2e84547e9b?vector=private&static=false",
+      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=2rEsyLS9623&vector=private&static=false",
+      "siteUrl": "https://www.jnps.tp.edu.tw",
+      "attachments": [
+        "轉知衛生福利部辦理「116年度疑似或社區精神病人照護優化計畫」公文.pdf"
+      ],
+      "summary": "相關表單及資訊請上雲端網址： https://reurl.cc/eLWLrb。 此次更新表單及本連結同步置於本市心理衛生中心官網。"
+    },
+    {
+      "id": "guangfu-teacher-activities:6b35b8517ef2f72fd082ec34",
+      "sourceId": "guangfu-teacher-activities",
+      "guid": "6b35b8517ef2f72fd082ec34",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "教師研習及活動",
+      "title": "臺北市教師研習中心「116 年度『用SEL串起教室內師生共好的幸 福』班級經營系列課程(第1-2期)」",
+      "published": "2026-12-31T02:03:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b35b8517ef2f72fd082ec34?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=GfVDvAq0432&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [
+        "30180601_1156003859_ATTCH1.pdf"
+      ],
+      "summary": "一、依臺北市政府教育局委託暨本中心116年度研習行事曆及教 育部社會情緒學習中長程計畫第一期五年計畫辦理。 二、參加對象：本市各級學校教師。 三、各期研習主題、時間及上課地點如下： (一)第1期「用正念澆灌班級安定力量」： １、時間:116年1月25至27日（星期一至三），09：00~16: 10，共3日。 ２、地點：本中心第一教室。 ３、人數：25人。 (二)第2期「教室裡的薩提爾對話練習」： １、時間:116年2月1、2日（星期一、二），09：00~16： 10，共2日。 ２、地點：本中心第五教室。 ３、人數：40人。"
+    },
+    {
+      "id": "guangfu-school-announcements:6b35b7e593efcb2fb93742ae",
+      "sourceId": "guangfu-school-announcements",
+      "guid": "6b35b7e593efcb2fb93742ae",
+      "schools": [
+        "光復國小"
+      ],
+      "source": "學校公告",
+      "title": "客家委員會委託國立臺灣師範大學辦理「116年度客 語能力認證」",
+      "published": "2026-12-31T02:01:00+00:00",
+      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b35b7e593efcb2fb93742ae?vector=private&static=false",
+      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=UFKVG9l8827&vector=private&static=false",
+      "siteUrl": "https://www.kfps.tp.edu.tw",
+      "attachments": [
+        "30180598_1150161064_ATTCH5.pdf"
+      ],
+      "summary": "一、依據國立臺灣師範大學115年12月19日師大進字第 1151036235號函辦理。 二、旨揭認證相關報名詳細資訊請參閱簡章或至「客語能力認 證」網站（https://hakkaexam.hakka.gov.tw）查詢，並 請協助將報名訊息公告周知。 三、為鼓勵公教人員報考，報名費補助及敘獎規定如下： (一)報名費補助：依「客家委員會補助全國公務人員、教育人員及軍警人員參加客語能力認證報名費作業要點」， 全國軍公教警人員完成測驗且無缺考者，每人補助報名 費新臺幣250元（同一腔調同一級別不得重複申請）。請 於考試結束後2個月內依規定提出申請。 (二)敘獎激勵：本府同仁通過客語能力認證之獎勵措施，請 依本府107年4月19日府授客二字第10730183000號函及 112年3月29日修正之「客家委員會獎勵客語績"
+    },
+    {
+      "id": "boai-latest:6b35acc0e2560029cb9be84b",
+      "sourceId": "boai-latest",
+      "guid": "6b35acc0e2560029cb9be84b",
+      "schools": [
+        "博愛國小"
+      ],
+      "source": "最新消息",
+      "title": "[公告] 12/31(四)晚間 校園暫停開放",
+      "published": "2026-12-31T01:00:00+00:00",
+      "url": "https://www.baps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/gg4ftPp2824/6b35acc0e2560029cb9be84b?vector=private&static=false",
+      "sourceUrl": "https://www.baps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/gg4ftPp2824?f=normal&%240=zs8Oj4O3919&vector=private&static=false",
+      "siteUrl": "https://www.baps.tp.edu.tw",
+      "attachments": [],
+      "summary": ""
+    },
+    {
+      "id": "jianan-administration:6b35a2b0b713aa28dfea545d",
+      "sourceId": "jianan-administration",
+      "guid": "6b35a2b0b713aa28dfea545d",
+      "schools": [
+        "建安國小"
+      ],
+      "source": "行政公告",
+      "title": "轉知~臺北市立大學博愛校區辦理115學年第2學期「言心翎兒童線上寫作班」線上課程",
+      "published": "2026-12-31T00:31:00+00:00",
+      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6b35a2b0b713aa28dfea545d?vector=private&static=false",
+      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=2rEsyLS9623&vector=private&static=false",
+      "siteUrl": "https://www.jnps.tp.edu.tw",
+      "attachments": [
+        "言心翎兒童線上寫作班招生海報.jpg"
+      ],
+      "summary": "說明： 一、旨揭活動業公告於本校博愛校區進修推廣處網站（https://cee.utaipei.edu.tw/），課程詳細資訊請至網 站查詢。 二、課程時間：116年2月17日至116年6月24日，每週三A班及週四B班。 三、招生對象：國小四年級至六年級學生。 四、報名日期：即日起至116年2月12日止。 五、請貴單位協助向職員或在校生宣導旨揭活動或張貼於貴單位公布欄，至紉公誼。 六、檢附課程招生海報1份，如有課程相關疑問，請逕洽本案承辦人翁小姐（02-23113040轉分機1523）。"
+    },
+    {
+      "id": "jianan-administration:6b35a0f0f9f49926799bd3da",
+      "sourceId": "jianan-administration",
+      "guid": "6b35a0f0f9f49926799bd3da",
+      "schools": [
+        "建安國小"
+      ],
+      "source": "行政公告",
+      "title": "轉知~台北市115學年度國民中小學本土語言（閩南語、客 家語）教學支援工作人員認證計畫",
+      "published": "2026-12-31T00:22:00+00:00",
+      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6b35a0f0f9f49926799bd3da?vector=private&static=false",
+      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=2rEsyLS9623&vector=private&static=false",
+      "siteUrl": "https://www.jnps.tp.edu.tw",
+      "attachments": [
+        "115學年度本土語言教學支援工作人員認證計畫.odt"
+      ],
+      "summary": "說明： 一、依據《國民中小學教學支援工作人員聘任辦法》及「臺北市國民中等學校本土教育計畫推動工作小組計畫」辦理。 二、旨揭計畫內容如下： (一)參加資格：年滿20歲以上，持有教育部臺灣閩南語語文能力認證中高級（含）以上證書或國立成功大學台灣語文測驗中心全民台語認證中高級（含）以上證書或行政院客家委員會中高級（含）以上客家語能力認證證書（已持有閩南語或客家語教學支援工作人員證書者，請勿報名）。 (二)認證辦法：認證工作分兩階段進行，兩階段均合格者，由本局核發認證合格證書。 １、第一階段：報名資格審查。 ２、第二階段：通過第一階段認證之人員，須參加本局安排之36小時專業培訓課程（以語言別分為2組，共通之教學專業能力課程合班進行課程，語言專業教學能力課程為分組授課，如附件1），及試教成績平均達 80分以上者，方為合格"
+    },
+    {
+      "id": "shared-education-department:https://www.doe.gov.taipei/News_Content.aspx?n=9AA0CC873BD001A2&s=68F63D9C3D5F7E7D",
+      "sourceId": "shared-education-department",
+      "guid": "",
+      "schools": [
+        "仁愛國小",
+        "建安國小",
+        "敦化國小",
+        "博愛國小",
+        "光復國小"
+      ],
+      "source": "教育局消息",
+      "title": "【轉知】高雄市116年度『高雄數位學園』網路假期-上網飆寒假作業活動實施計畫",
+      "published": "2026-12-30T11:42:00+00:00",
+      "url": "https://www.doe.gov.taipei/News_Content.aspx?n=9AA0CC873BD001A2&s=68F63D9C3D5F7E7D",
+      "sourceUrl": "https://www.doe.gov.taipei/OpenData.aspx?SN=C9413224249DB760",
+      "siteUrl": "https://www.doe.gov.taipei",
+      "attachments": [],
+      "summary": "一、辦理目的： （一）提供學生主動學習的機會，落實資訊融入各科教學之教育目標。 （二）鼓勵學生關心時事、重視健康，並養成學生正確運用網路資源的習慣。 二、計畫相關訊息如下（詳如附件）： (一)活動期程：自116年1月5日（星期二）起至116年2月28日（星期日）止，每日開放上線時間為上午7時至下午10時止。 (二)活動網址： https://netholiday.kh.edu.tw/ 。 (三)活動登入：請點選活動網站「師生登入」，本市師生請選擇「高雄市師生登入」，相關操作流程請至本活動網站線上教學區瀏覽；另外縣市師生請選擇「外縣市師生登入」。 三、倘有網站操作問題或未盡事宜，請逕洽本市光華國中教務處設備組楊組長，電話：07-722-2622分機513，電子郵件：yang289@khjh.kh.edu.tw。 "
+    },
     {
       "id": "guangfu-school-announcements:6b34ba7f69f5e5f07dd942e9",
       "sourceId": "guangfu-school-announcements",
@@ -1899,7 +2177,7 @@
       "sourceUrl": "https://www.japs.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/CN7rX6Q9429?f=normal&%240=JnMBUsP4627&vector=private&static=false",
       "siteUrl": "https://www.japs.tp.edu.tw",
       "attachments": [],
-      "summary": "請於 116年1月08日(星期五)18:00前 完成， 連結如下(截止日即關閉表單填寫): 115-2午餐調查表"
+      "summary": "請於 116年1月08日(星期五)18:00前 完成， 連結如下(截止日即關閉表單填寫): – 每位學生皆須填寫表單 115-2午餐調查表"
     },
     {
       "id": "guangfu-school-announcements:6b31abcb2d19b13669ad3ca7",
@@ -4565,7 +4843,7 @@
       "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=yEymbKs3017&vector=private&static=false",
       "siteUrl": "https://www.kfps.tp.edu.tw",
       "attachments": [
-        "115學年度六年級畢業紀念冊徵圖比賽實施計畫及注意事項.pdf"
+        "115學年度六年級畢冊徵圖比賽實施計畫及注意事項.pdf"
       ],
       "summary": "115學年度六年級畢業紀念冊徵圖比賽實施計畫及注意事項 ，如附件。"
     },
@@ -10583,7 +10861,7 @@
         "光復國小"
       ],
       "source": "學校公告",
-      "title": "臺北市光復國小115學年度第二學期課後照顧班招生簡章",
+      "title": "[熱烈報名中]臺北市光復國小115學年度第二學期課後照顧班招生簡章",
       "published": "2026-12-03T05:25:00+00:00",
       "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/6b10fd761b1fd417d4a4d667?vector=private&static=false",
       "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=UFKVG9l8827&vector=private&static=false",
@@ -82724,259 +83002,6 @@
         "資訊素養與倫理授課教材意見表.odt"
       ],
       "summary": "一、依據 臺北市114學年度所屬學校科技人文素養教育宣導實施計畫。 二、目的 為培養學生正確使用網路態度、資訊辨別及批判思考能力，並能運用資訊科技於學習與生活，建立健康、合理與合法的資訊科技使用素養，並鼓勵教師於各類教學活動中，融入資訊素養與倫理概念，落實資訊素養與倫理教育，特訂定本計畫。 三、實施期程與學校 實施期程： 自計畫核定日起至 115年6月30日 止。 實施學校： 本局所屬公私立高中以下各級學校。 四、實施方式 融入教育： 學校須將資訊素養教育融入親職教育及學生生活輔導教育，向家長進行資訊素養與倫理宣導，並篩選網路成癮學生進行相關生活輔導。 教材運用： 教師得運用本局編製之最新版本高中職、國中、國小「資訊素養與倫理」教材，於資訊課程中實施或融入相關學習領域(學科)之教學活動。 多元活動： 各校得規劃"
-    },
-    {
-      "id": "jianan-administration:6954e20aa42f4b05b8f26719",
-      "sourceId": "jianan-administration",
-      "guid": "6954e20aa42f4b05b8f26719",
-      "schools": [
-        "建安國小"
-      ],
-      "source": "行政公告",
-      "title": "無差別攻擊事件『全民』應變指引：民眾保命關鍵三步驟",
-      "published": "2025-12-31T08:39:00+00:00",
-      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6954e20aa42f4b05b8f26719?vector=private&static=false",
-      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=2rEsyLS9623&vector=private&static=false",
-      "siteUrl": "https://www.jnps.tp.edu.tw",
-      "attachments": [],
-      "summary": "臺北市政府製作「無差別攻擊事件『全民』應變指引」，提醒民眾保命關鍵三步驟： 一、跑（先跑） 二、躲（躲好） 三、報（通報）"
-    },
-    {
-      "id": "dunhua-music-admissions:6954cd9a7b048bd3cbe6e963",
-      "sourceId": "dunhua-music-admissions",
-      "guid": "6954cd9a7b048bd3cbe6e963",
-      "schools": [
-        "敦化國小"
-      ],
-      "source": "音樂班招生",
-      "title": "本校114學年度音樂班成果展演暨115學年度國小音樂班招生鑑定說明活動，歡迎有興趣的親師生踴躍報名參與!",
-      "published": "2025-12-31T07:13:00+00:00",
-      "url": "https://www.thps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/OBVPqIm7874/6954cd9a7b048bd3cbe6e963?vector=private&static=false",
-      "sourceUrl": "https://www.thps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/OBVPqIm7874?f=normal&%240=nqWtXXy0401&vector=private&static=false",
-      "siteUrl": "https://www.thps.tp.edu.tw",
-      "attachments": [
-        "114臺北市松山區敦化國小音樂班成果展演 暨 115招生鑑定說明活動_海報.png"
-      ],
-      "summary": "一、依據114年12月23日北市古國輔字第1146009912號函辦理。 二、旨揭活動資訊如下： ★時間：115年 1月17日(星期六) 上午9：00起-11：00 。 ★地點：本校敦樸樓2樓 展演廳 (地址：臺北市松山區敦化北路2號，本校不便開放汽機車臨停， 請多利用大眾運輸工具，可乘捷運至臺北小巨蛋站2號出口 或公車至「市立體育場、八德敦化路口、臺視、台安醫院」站)。 ★活動內容： 1. 本校藝術才能音樂班114學年度成果展演。 2. 介紹本校藝術才能音樂班概況。 3. 臺北市115學年度國小藝術才能音樂班新生暨轉學生聯合招生鑑定術科測驗重點說明、 招生鑑定期程等相關作業說明。 ★活動報名時間：即日起開放報名至 115年1月16日(星期五)中午12:00止 。 ★活動報名表單連結： https://form"
-    },
-    {
-      "id": "dunhua-other:6954cd9a7b048bd3cbe6e963",
-      "sourceId": "dunhua-other",
-      "guid": "6954cd9a7b048bd3cbe6e963",
-      "schools": [
-        "敦化國小"
-      ],
-      "source": "其他公告",
-      "title": "本校114學年度音樂班成果展演暨115學年度國小音樂班招生鑑定說明活動，歡迎有興趣的親師生踴躍報名參與!",
-      "published": "2025-12-31T07:13:00+00:00",
-      "url": "https://www.thps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/OBVPqIm7874/6954cd9a7b048bd3cbe6e963?vector=private&static=false",
-      "sourceUrl": "https://www.thps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/OBVPqIm7874?f=normal&%240=H0q9lCm0232&vector=private&static=false",
-      "siteUrl": "https://www.thps.tp.edu.tw",
-      "attachments": [
-        "114臺北市松山區敦化國小音樂班成果展演 暨 115招生鑑定說明活動_海報.png"
-      ],
-      "summary": "一、依據114年12月23日北市古國輔字第1146009912號函辦理。 二、旨揭活動資訊如下： ★時間：115年 1月17日(星期六) 上午9：00起-11：00 。 ★地點：本校敦樸樓2樓 展演廳 (地址：臺北市松山區敦化北路2號，本校不便開放汽機車臨停， 請多利用大眾運輸工具，可乘捷運至臺北小巨蛋站2號出口 或公車至「市立體育場、八德敦化路口、臺視、台安醫院」站)。 ★活動內容： 1. 本校藝術才能音樂班114學年度成果展演。 2. 介紹本校藝術才能音樂班概況。 3. 臺北市115學年度國小藝術才能音樂班新生暨轉學生聯合招生鑑定術科測驗重點說明、 招生鑑定期程等相關作業說明。 ★活動報名時間：即日起開放報名至 115年1月16日(星期五)中午12:00止 。 ★活動報名表單連結： https://form"
-    },
-    {
-      "id": "dunhua-school-affairs:6954cd9a7b048bd3cbe6e963",
-      "sourceId": "dunhua-school-affairs",
-      "guid": "6954cd9a7b048bd3cbe6e963",
-      "schools": [
-        "敦化國小"
-      ],
-      "source": "校務公告",
-      "title": "本校114學年度音樂班成果展演暨115學年度國小音樂班招生鑑定說明活動，歡迎有興趣的親師生踴躍報名參與!",
-      "published": "2025-12-31T07:13:00+00:00",
-      "url": "https://www.thps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/OBVPqIm7874/6954cd9a7b048bd3cbe6e963?vector=private&static=false",
-      "sourceUrl": "https://www.thps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/OBVPqIm7874?f=normal&%240=1hdeMSJ5377&vector=private&static=false",
-      "siteUrl": "https://www.thps.tp.edu.tw",
-      "attachments": [
-        "114臺北市松山區敦化國小音樂班成果展演 暨 115招生鑑定說明活動_海報.png"
-      ],
-      "summary": "一、依據114年12月23日北市古國輔字第1146009912號函辦理。 二、旨揭活動資訊如下： ★時間：115年 1月17日(星期六) 上午9：00起-11：00 。 ★地點：本校敦樸樓2樓 展演廳 (地址：臺北市松山區敦化北路2號，本校不便開放汽機車臨停， 請多利用大眾運輸工具，可乘捷運至臺北小巨蛋站2號出口 或公車至「市立體育場、八德敦化路口、臺視、台安醫院」站)。 ★活動內容： 1. 本校藝術才能音樂班114學年度成果展演。 2. 介紹本校藝術才能音樂班概況。 3. 臺北市115學年度國小藝術才能音樂班新生暨轉學生聯合招生鑑定術科測驗重點說明、 招生鑑定期程等相關作業說明。 ★活動報名時間：即日起開放報名至 115年1月16日(星期五)中午12:00止 。 ★活動報名表單連結： https://form"
-    },
-    {
-      "id": "guangfu-personnel:69549751f245cdd42b5aba46",
-      "sourceId": "guangfu-personnel",
-      "guid": "69549751f245cdd42b5aba46",
-      "schools": [
-        "光復國小"
-      ],
-      "source": "人事資訊",
-      "title": "轉知：大陸委員會宣導「強化公務員赴陸港澳管理機制精進措施」",
-      "published": "2025-12-31T03:19:00+00:00",
-      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/69549751f245cdd42b5aba46?vector=private&static=false",
-      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=MacAbVJ0472&vector=private&static=false",
-      "siteUrl": "https://www.kfps.tp.edu.tw",
-      "attachments": [
-        "來文：臺北市政府人事處 函.pdf",
-        "附件：大陸委員會 函.pdf"
-      ],
-      "summary": ""
-    },
-    {
-      "id": "guangfu-policies:69549751f245cdd42b5aba46",
-      "sourceId": "guangfu-policies",
-      "guid": "69549751f245cdd42b5aba46",
-      "schools": [
-        "光復國小"
-      ],
-      "source": "政策法規",
-      "title": "轉知：大陸委員會宣導「強化公務員赴陸港澳管理機制精進措施」",
-      "published": "2025-12-31T03:19:00+00:00",
-      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/69549751f245cdd42b5aba46?vector=private&static=false",
-      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=gVIA7Pi7760&vector=private&static=false",
-      "siteUrl": "https://www.kfps.tp.edu.tw",
-      "attachments": [
-        "來文：臺北市政府人事處 函.pdf",
-        "附件：大陸委員會 函.pdf"
-      ],
-      "summary": ""
-    },
-    {
-      "id": "guangfu-personnel:69548deaea3b3bd455f4c7b0",
-      "sourceId": "guangfu-personnel",
-      "guid": "69548deaea3b3bd455f4c7b0",
-      "schools": [
-        "光復國小"
-      ],
-      "source": "人事資訊",
-      "title": "轉知：勞動部有關性別平等工作法第20條第1項令釋，家庭照顧假得以「小時」為請假單位相關疑義一案",
-      "published": "2025-12-31T02:40:00+00:00",
-      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/69548deaea3b3bd455f4c7b0?vector=private&static=false",
-      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=MacAbVJ0472&vector=private&static=false",
-      "siteUrl": "https://www.kfps.tp.edu.tw",
-      "attachments": [
-        "來文：臺北市政府勞動局函.pdf",
-        "附件1：勞動部函.pdf"
-      ],
-      "summary": "一、依性別平等工作法第20條第1項規定：「受僱者於其家庭成員預防接種、發生嚴重之疾病或其他重大事故須親自照顧時，得請家庭照顧假；其請假日數併入事假計算，全年以7日為限。」。 二、次依勞動部114年12月1日勞動條4字第1140148574號令，為利受僱者彈性運用，若確有親自照顧家庭成員之需求，得以小時為請假單位，雇主不得拒絕。前開請假單位若以小時計，7日之計算，得以「每日8小時」乘以7，共計56小時計給之；受僱者擇定以小時為請假單位後，不得變更。 三、前開所稱「每日8小時」係依勞動基準法第30條第1項所定之正常工作時數（每日不得超過8小時）計算。爰如事業單位約定之每日正常工時少於8小時者，得從其約定計給之（例如每日正常工時7小時，雇主得以每日7小時乘以7，共計49小時計給之）。另，雇主如與適用該法第84條之1規"
-    },
-    {
-      "id": "jianan-honors:69548c0275efdbd40edc6c3b",
-      "sourceId": "jianan-honors",
-      "guid": "69548c0275efdbd40edc6c3b",
-      "schools": [
-        "建安國小"
-      ],
-      "source": "榮譽榜",
-      "title": "恭喜本校學生參加中華民國選拔日本第五十六回世界兒童畫展國內徵畫比賽，榮獲佳績",
-      "published": "2025-12-31T02:32:00+00:00",
-      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/69548c0275efdbd40edc6c3b?vector=private&static=false",
-      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=AQoMNBw7626&vector=private&static=false",
-      "siteUrl": "https://www.jnps.tp.edu.tw",
-      "attachments": [],
-      "summary": "恭喜本校學生榮獲佳績： 三年11班 廖韻恩 同學 榮獲 優選 ，感謝葉可唯老師指導 四年12班 黃詩媃 同學 榮獲 優選 ，感謝楊宜璟老師指導"
-    },
-    {
-      "id": "guangfu-personnel:69548aafeecc1bd46ea0a407",
-      "sourceId": "guangfu-personnel",
-      "guid": "69548aafeecc1bd46ea0a407",
-      "schools": [
-        "光復國小"
-      ],
-      "source": "人事資訊",
-      "title": "轉知：大陸委員會修正「常態化、制度化查核人員範圍表」，自115年1月1日起施行。",
-      "published": "2025-12-31T02:26:00+00:00",
-      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/69548aafeecc1bd46ea0a407?vector=private&static=false",
-      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=MacAbVJ0472&vector=private&static=false",
-      "siteUrl": "https://www.kfps.tp.edu.tw",
-      "attachments": [
-        "附件2：大陸委員會函.pdf",
-        "附件1：行政院人事行政總處原函.pdf",
-        "附件3：常態化、制度化查核人員範圍表.pdf",
-        "來文：臺北市政府人事處函.pdf"
-      ],
-      "summary": "鑒於內政部、中央選舉委員會於本(114)年11月27日修正發布公職人員選舉罷免法施行細則第15條，往後我國公職人員候選人、政黨申請登記全國不分區及僑居國外國民選舉候選人之登記申請調查表，應包括未在中國大陸設有戶籍(含領用中共身分證、定居證)及領用陸方護照之具結情形，並刊登於選舉公報，爰大陸委員會配合修正「常態化、制度化查核人員範圍表」，刪除原備註2。"
-    },
-    {
-      "id": "guangfu-policies:69548aafeecc1bd46ea0a407",
-      "sourceId": "guangfu-policies",
-      "guid": "69548aafeecc1bd46ea0a407",
-      "schools": [
-        "光復國小"
-      ],
-      "source": "政策法規",
-      "title": "轉知：大陸委員會修正「常態化、制度化查核人員範圍表」，自115年1月1日起施行。",
-      "published": "2025-12-31T02:26:00+00:00",
-      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/69548aafeecc1bd46ea0a407?vector=private&static=false",
-      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=gVIA7Pi7760&vector=private&static=false",
-      "siteUrl": "https://www.kfps.tp.edu.tw",
-      "attachments": [
-        "附件2：大陸委員會函.pdf",
-        "附件1：行政院人事行政總處原函.pdf",
-        "附件3：常態化、制度化查核人員範圍表.pdf",
-        "來文：臺北市政府人事處函.pdf"
-      ],
-      "summary": "鑒於內政部、中央選舉委員會於本(114)年11月27日修正發布公職人員選舉罷免法施行細則第15條，往後我國公職人員候選人、政黨申請登記全國不分區及僑居國外國民選舉候選人之登記申請調查表，應包括未在中國大陸設有戶籍(含領用中共身分證、定居證)及領用陸方護照之具結情形，並刊登於選舉公報，爰大陸委員會配合修正「常態化、制度化查核人員範圍表」，刪除原備註2。"
-    },
-    {
-      "id": "guangfu-policies:69547242a42f4b05b8d9e653",
-      "sourceId": "guangfu-policies",
-      "guid": "69547242a42f4b05b8d9e653",
-      "schools": [
-        "光復國小"
-      ],
-      "source": "政策法規",
-      "title": "轉知：臺北市信義區『忠泰繹社區』周邊戶外公 共區域，自115年1月15日起為全面禁止吸菸場所",
-      "published": "2025-12-31T00:45:00+00:00",
-      "url": "https://www.kfps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/QOp9Na24754/69547242a42f4b05b8d9e653?vector=private&static=false",
-      "sourceUrl": "https://www.kfps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/QOp9Na24754?f=normal&%240=gVIA7Pi7760&vector=private&static=false",
-      "siteUrl": "https://www.kfps.tp.edu.tw",
-      "attachments": [],
-      "summary": "臺北市信義區『忠泰繹社區』周邊戶外公 共區域，自115年1月15日起為全面禁止吸菸場所 為維護民眾不吸二手菸之健康權益，建構戶外無菸環境， 本局依據菸害防制法第19條第1項第4款規定，預告臺北市 信義區「忠泰繹社區」周邊戶外公共區域(地址:信義區市 民大道6段312-320號)，自115年1月15日起為全面禁止吸菸 場所。 屆時違反規定於上開禁菸場所吸菸者，將依菸害防制法第 40條第2項規定，處新臺幣2,000元以上1萬元以下罰鍰。"
-    },
-    {
-      "id": "jianan-competition-info:6953aeedeecc1bd46e86d48a",
-      "sourceId": "jianan-competition-info",
-      "guid": "6953aeedeecc1bd46e86d48a",
-      "schools": [
-        "建安國小"
-      ],
-      "source": "比賽資訊",
-      "title": "溫世仁文教基金會115年中小學作文比賽實施計畫",
-      "published": "2025-12-30T10:51:00+00:00",
-      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6953aeedeecc1bd46e86d48a?vector=private&static=false",
-      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=hDkhWnW9267&vector=private&static=false",
-      "siteUrl": "https://www.jnps.tp.edu.tw",
-      "attachments": [
-        "115年溫世仁中小學作文比賽實施計畫.pdf"
-      ],
-      "summary": "本校初賽將結合校內多語文競賽作文類聯合辦理，已由各班提報參加名單。"
-    },
-    {
-      "id": "jianan-competition-info:6953adf67b048bd3cbbe4b98",
-      "sourceId": "jianan-competition-info",
-      "guid": "6953adf67b048bd3cbbe4b98",
-      "schools": [
-        "建安國小"
-      ],
-      "source": "比賽資訊",
-      "title": "115年度柯華葳線上數位閱讀專題探究學習與競賽實施計畫",
-      "published": "2025-12-30T10:46:00+00:00",
-      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6953adf67b048bd3cbbe4b98?vector=private&static=false",
-      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=hDkhWnW9267&vector=private&static=false",
-      "siteUrl": "https://www.jnps.tp.edu.tw",
-      "attachments": [
-        "115柯華葳線上數位閱讀專題探究學習與競賽實施計畫.pdf"
-      ],
-      "summary": "一、依據教育部國民及學前教育署114年12月24日臺教國署國字第1140132724A號函辦理。 二、為鼓勵學生運用線上數位閱讀，並合作進行專題探究，旨揭基金會辦理學生競賽與提供學生體驗探究學習歷程，培養學生定義問題、搜尋瀏覽及統整等數位閱讀核心能力學習。 三、旨揭計畫以四至九年級學生為參加對象，各校可結合校內相關課程，鼓勵學生參與，並依計畫各階段時程上傳探究學習內容、完成專題探究報告及選擇是否參加後續競賽， 計畫期程說明如下： (一)線上報名：115年1月12日至3月3日（報名網址：https://eliteracy.twnread.org.tw/） (二)公告報名完成名單：115年3月5日。 (三)學生進行探究：115年3月6日至115年6月10日。 (四)初賽初審及結果公告：115年6月11日至6月25日"
-    },
-    {
-      "id": "jianan-honors:6953a8c40dddb1d47fd7d324",
-      "sourceId": "jianan-honors",
-      "guid": "6953a8c40dddb1d47fd7d324",
-      "schools": [
-        "建安國小"
-      ],
-      "source": "榮譽榜",
-      "title": "恭喜本校學生參加本市114兒童美術創作展獲獎參展",
-      "published": "2025-12-30T10:21:00+00:00",
-      "url": "https://www.jnps.tp.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/61W1ukq5586/6953a8c40dddb1d47fd7d324?vector=private&static=false",
-      "sourceUrl": "https://www.jnps.tp.edu.tw/nss/main/feeder/5abf2d62aa93092cee58ceb4/61W1ukq5586?f=normal&%240=AQoMNBw7626&vector=private&static=false",
-      "siteUrl": "https://www.jnps.tp.edu.tw",
-      "attachments": [],
-      "summary": "恭喜本校學生獲參展臺北市114學年度「小小美術家」兒童美術創作展 恭喜以下得獎同學，感謝老師辛勞指導! 一年3班 陳泱穎 「快樂的小猴子」 指導老師：林欣穎 *今年獲獎參展作品擬於115年4月初以線上展覽方式展出。 *獲參展學生獎狀將於115年6月兒童朝會時公開表揚頒獎，請等候領獎通知。(當日會發回獲展作品)"
     }
   ]
 }
